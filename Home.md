@@ -175,3 +175,4 @@ try {
     // exception process
 }
 ```
+If you create a sub wallet, you can Sync the data from the connected node. we can send and receive ela with this wallet.
