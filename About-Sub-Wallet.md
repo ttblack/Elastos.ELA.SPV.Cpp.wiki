@@ -1,3 +1,5 @@
+This document describes how to create and publish transactions
+
 ## Sub wallet
 
 * Create a normal transfer asset transaction
