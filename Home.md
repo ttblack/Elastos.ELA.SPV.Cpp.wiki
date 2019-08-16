@@ -1,3 +1,5 @@
+This is an instruction for demonstrating creating a wallet and communicating with node.
+
 ## Initialize
 
 Copy all files(Config.cfg, mnemonic_chinese.txt mnemonic_*.txt) from `Data` directory of source code to the `rootPath`, and then create an instance of **MasterWalletManager**
@@ -32,11 +34,11 @@ try {
 }
 ```
 
-## Create master wallet
+## Create a master wallet
 
 If **"manager->GetAllMasterWallets()"** lists are empty, then create one as needed
 
-* Create standard HD master wallet with mnemonic
+* Create standard HD master wallet with the mnemonic
 
 ```c++
 const std::string walletID = "HDWalletID";
@@ -52,7 +54,7 @@ try {
 }
 ```
 
-* Create 3/4 **multi sign** master wallet with mnemonic
+* Create 3/4 **multi-sign** master wallet with the mnemonic
 
 ```c++
 // ...
@@ -72,7 +74,7 @@ try {
 }
 ```
 
-* Create 3/4 **readonly multi sign** master wallet
+* Create 3/4 **read-only multi-sign** master wallet
 
 ```c++
 // ...
@@ -105,7 +107,7 @@ try {
 }
 ```
 
-* Create a subwallet
+* Create a sub wallet
 
 ```c++
 uint64_t feePerKB = 10000;
