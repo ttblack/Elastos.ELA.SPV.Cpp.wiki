@@ -1,4 +1,4 @@
-This document describes how to create and publish transactions
+This is an instruction for how to create and publish a transaction
 
 ## Sub wallet
 
