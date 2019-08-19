@@ -4,6 +4,8 @@ This is an instruction for creating a wallet and communicating with node.
 - [Create Master-Wallet](#Create-a-master-wallet)
 - [Create Sub-wallet](#Create-a-sub-wallet)
 - [Register callback for sub walle](#Register-callback-for-sub-wallet)
+- [Remove callback from sub wallet](#Remove-callback-from-sub-wallet)
+- [Deinitialize](#Deinitialize)
 - [Demo of details](#Demo-of-details)
 
 ## Initialize
@@ -171,7 +173,7 @@ try {
 }
 ```
 
-* Remove callback from sub wallet
+## Remove callback from sub wallet
 
 ```c++
 // ...
@@ -182,6 +184,27 @@ try {
 }
 ```
 If you create a sub wallet, you can Sync the data from the connected node. we can send and receive ela with this wallet.
+
+## Remove master wallet
+
+Destroy a master wallet created before, and remove local storage
+
+```c++
+try {
+    manager->DestroyWallet(walletID);
+} catch (...) {
+    // exception process
+}
+```
+
+## Deinitialize
+
+Delete instance **MasterWalletManager** before program exit
+
+```c++
+delete manager;
+```
+
 
 ## Demo of details
 <https://github.com/elastos/Elastos.ELA.SPV.Cpp/blob/master/Sample/Sample.cpp>
