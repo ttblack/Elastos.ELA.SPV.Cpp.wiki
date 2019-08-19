@@ -177,5 +177,5 @@ try {
 ```
 If you create a sub wallet, you can Sync the data from the connected node. we can send and receive ela with this wallet.
 
-##Demo of details
+## Demo of details
 <https://github.com/elastos/Elastos.ELA.SPV.Cpp/blob/master/Sample/Sample.cpp>
