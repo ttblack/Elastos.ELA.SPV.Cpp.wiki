@@ -1,0 +1,114 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+I\+D\+Agent Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent}\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_afdb84321a42701b511465311c82fb196}{Derive\+I\+D\+And\+Key\+For\+Purpose}} (uint32\+\_\+t purpose, uint32\+\_\+t index)=0
+\item 
+virtual bool \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae4046776cd086a658db9966f239ee4e0}{Is\+I\+D\+Valid}} (const std\+::string \&id)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae64fba3e99e6b9e2c22c575b40a7f207}{Generate\+Program}} (const std\+::string \&id, const std\+::string \&message, const std\+::string \&password)=0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a8f916a7286cb0cdd7410f2916537149b}{Sign}} (const std\+::string \&id, const std\+::string \&message, const std\+::string \&password)=0
+\item 
+virtual std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a4b9cec0794d68ee16d845442c6bf3ed8}{Get\+All\+I\+Ds}} () const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ab3b04daeab2f3df9135339cc1898b125}{Get\+Public\+Key}} (const std\+::string \&id) const =0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_afdb84321a42701b511465311c82fb196}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_afdb84321a42701b511465311c82fb196}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!DeriveIDAndKeyForPurpose@{DeriveIDAndKeyForPurpose}}
+\index{DeriveIDAndKeyForPurpose@{DeriveIDAndKeyForPurpose}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{DeriveIDAndKeyForPurpose()}{DeriveIDAndKeyForPurpose()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Derive\+I\+D\+And\+Key\+For\+Purpose (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{purpose,  }\item[{uint32\+\_\+t}]{index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Derive id by specified purpose and index. 
+\begin{DoxyParams}{Parameters}
+{\em purpose} & for indicating a subtree to derive a chain of sub keys. Purpose should not be 44, which is reserved HD wallet path purpose. \\
+\hline
+{\em index} & for generating sub keys sequentially. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return generated id correspond to the {\ttfamily key}. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae64fba3e99e6b9e2c22c575b40a7f207}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae64fba3e99e6b9e2c22c575b40a7f207}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!GenerateProgram@{GenerateProgram}}
+\index{GenerateProgram@{GenerateProgram}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{GenerateProgram()}{GenerateProgram()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Generate\+Program (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{id,  }\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Generate a program data by passing payload of id transaction 
+\begin{DoxyParams}{Parameters}
+{\em id} & specify id address \\
+\hline
+{\em message} & is the content of payload in json format. \\
+\hline
+{\em password} & is the pay password of the master wallet. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return program data in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a4b9cec0794d68ee16d845442c6bf3ed8}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a4b9cec0794d68ee16d845442c6bf3ed8}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!GetAllIDs@{GetAllIDs}}
+\index{GetAllIDs@{GetAllIDs}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{GetAllIDs()}{GetAllIDs()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$std\+::string$>$ Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Get\+All\+I\+Ds (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all generated ids. \begin{DoxyReturn}{Returns}
+list of id. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ab3b04daeab2f3df9135339cc1898b125}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ab3b04daeab2f3df9135339cc1898b125}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!GetPublicKey@{GetPublicKey}}
+\index{GetPublicKey@{GetPublicKey}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{GetPublicKey()}{GetPublicKey()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Get\+Public\+Key (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{id }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get public key of the id. 
+\begin{DoxyParams}{Parameters}
+{\em id} & specify id address \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+public key in hex string format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae4046776cd086a658db9966f239ee4e0}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_ae4046776cd086a658db9966f239ee4e0}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!IsIDValid@{IsIDValid}}
+\index{IsIDValid@{IsIDValid}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{IsIDValid()}{IsIDValid()}}
+{\footnotesize\ttfamily virtual bool Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Is\+I\+D\+Valid (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Verify a id (address). 
+\begin{DoxyParams}{Parameters}
+{\em id} & to be verified. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if valid, otherwise return false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a8f916a7286cb0cdd7410f2916537149b}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent_a8f916a7286cb0cdd7410f2916537149b}} 
+\index{Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}!Sign@{Sign}}
+\index{Sign@{Sign}!Elastos::ElaWallet::IIDAgent@{Elastos::ElaWallet::IIDAgent}}
+\doxysubsubsection{\texorpdfstring{Sign()}{Sign()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Agent\+::\+Sign (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{id,  }\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Sign message through private key of the id. 
+\begin{DoxyParams}{Parameters}
+{\em id} & specify id address \\
+\hline
+{\em message} & need to signed, it should not be empty. \\
+\hline
+{\em pay\+Password} & use to decrypt the root private key temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+signed data of the message. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+I\+D\+Agent.\+h\end{DoxyCompactItemize}

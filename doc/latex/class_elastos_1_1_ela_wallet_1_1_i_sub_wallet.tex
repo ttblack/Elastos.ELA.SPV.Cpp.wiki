@@ -1,0 +1,384 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+Sub\+Wallet Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+Inheritance diagram for Elastos\+::Ela\+Wallet\+::I\+Sub\+Wallet\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.258065cm]{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a50d33c5fab1cd07b18edc888fb667cbd}{$\sim$\+I\+Sub\+Wallet}} () noexcept
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a32ec971822ede19445c7389c3abc219e}{Get\+Chain\+ID}} () const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a66cd9e8cf56708a38f76e01f0562e2ad}{Get\+Basic\+Info}} () const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a205650ed718bac3749dbc8305659282d}{Get\+Balance\+Info}} () const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a856441e10542c17b11565f63275ae552}{Get\+Balance}} (Balance\+Type type=Default) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a53304489c6e922407bf00a5bb6075990}{Get\+Balance\+With\+Address}} (const std\+::string \&address, Balance\+Type type=Default) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a7fe66c84c31e64c86cfcdbf8b12da3a2}{Create\+Address}} ()=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_adc9af910ff76a7ff72f95056cc226ebd}{Get\+All\+Address}} (uint32\+\_\+t start, uint32\+\_\+t count) const =0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a275f83e5673ee04d3f1f507ffde68444}{Add\+Callback}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}{I\+Sub\+Wallet\+Callback}} $\ast$sub\+Callback)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a9b36d325049f9493abba76efd4749f13}{Remove\+Callback}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}{I\+Sub\+Wallet\+Callback}} $\ast$sub\+Callback)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a98b9d94e4424f2a5085a74b8ca22ac51}{Create\+Transaction}} (const std\+::string \&from\+Address, const std\+::string \&to\+Address, const std\+::string \&amount, const std\+::string \&memo, bool use\+Voted\+U\+T\+XO=false)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ad921c3ac5edd9aa9f12b09b77eb376f0}{Get\+All\+U\+T\+X\+Os}} (uint32\+\_\+t start, uint32\+\_\+t count, const std\+::string \&address) const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac15c098f6e08f642acd5c869b2568d8d}{Create\+Consolidate\+Transaction}} (const std\+::string \&memo, bool use\+Voted\+U\+T\+XO=false)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a1ff4a028d515520be092944aa22cf107}{Sign\+Transaction}} (const nlohmann\+::json \&created\+Tx, const std\+::string \&pay\+Password)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a448309ea8c06f855688b7bb5231b4d76}{Get\+Transaction\+Signed\+Info}} (const nlohmann\+::json \&tx) const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a061e513cdc4e027dae3484918c2c1d30}{Publish\+Transaction}} (const nlohmann\+::json \&signed\+Tx)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac9890bb93968b860fb1392c02122ec73}{Get\+All\+Transaction}} (uint32\+\_\+t start, uint32\+\_\+t count, const std\+::string \&address\+Or\+Txid) const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a6431602472b33068d09df8c833fcfbcf}{Get\+All\+Coin\+Base\+Transaction}} (uint32\+\_\+t start, uint32\+\_\+t count, const std\+::string \&tx\+ID) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a951644b524bf12751cf9a0d585f17692}{Sign}} (const std\+::string \&message, const std\+::string \&pay\+Password)=0
+\item 
+virtual bool \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a19fbead51adfc1d9b0fa813a988f0039}{Check\+Sign}} (const std\+::string \&public\+Key, const std\+::string \&message, const std\+::string \&signature)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a931ea21fe7c0f2c1beff12ea498ebb3d}{Get\+Asset\+Info}} (const std\+::string \&asset\+ID) const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a942e12e759ec948f862e8511f7876c45}{Get\+Owner\+Public\+Key\+Ring}} () const =0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a736b5b873ee4d360f54dff6e27d3a1e8}{Sync\+Start}} ()=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a3a2efbad8971bfa67cd063bc09d0ec06}{Sync\+Stop}} ()=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a50d33c5fab1cd07b18edc888fb667cbd}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a50d33c5fab1cd07b18edc888fb667cbd}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!````~ISubWallet@{$\sim$ISubWallet}}
+\index{````~ISubWallet@{$\sim$ISubWallet}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{$\sim$ISubWallet()}{~ISubWallet()}}
+{\footnotesize\ttfamily virtual Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::$\sim$\+I\+Sub\+Wallet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}, {\ttfamily [noexcept]}}
+
+Virtual destructor. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a275f83e5673ee04d3f1f507ffde68444}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a275f83e5673ee04d3f1f507ffde68444}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!AddCallback@{AddCallback}}
+\index{AddCallback@{AddCallback}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{AddCallback()}{AddCallback()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Add\+Callback (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}{I\+Sub\+Wallet\+Callback}} $\ast$}]{sub\+Callback }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Add a sub wallet callback object listened to current sub wallet. 
+\begin{DoxyParams}{Parameters}
+{\em sub\+Callback} & is a pointer who want to listen events of current sub wallet. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a19fbead51adfc1d9b0fa813a988f0039}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a19fbead51adfc1d9b0fa813a988f0039}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!CheckSign@{CheckSign}}
+\index{CheckSign@{CheckSign}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{CheckSign()}{CheckSign()}}
+{\footnotesize\ttfamily virtual bool Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Check\+Sign (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{public\+Key,  }\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{signature }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Verify signature by public key and raw message. This method can check signatures signed by any private keys not just the root private key of the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em public\+Key} & belong to the private key signed the signature. \\
+\hline
+{\em message} & raw data. \\
+\hline
+{\em signature} & signed data by a private key that correspond to the public key. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true or false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a7fe66c84c31e64c86cfcdbf8b12da3a2}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a7fe66c84c31e64c86cfcdbf8b12da3a2}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!CreateAddress@{CreateAddress}}
+\index{CreateAddress@{CreateAddress}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{CreateAddress()}{CreateAddress()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Create\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a new address or return existing unused address. Note that if create the sub wallet by setting the single\+Address to true, will always return the single address. \begin{DoxyReturn}{Returns}
+a new address or existing unused address. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac15c098f6e08f642acd5c869b2568d8d}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac15c098f6e08f642acd5c869b2568d8d}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!CreateConsolidateTransaction@{CreateConsolidateTransaction}}
+\index{CreateConsolidateTransaction@{CreateConsolidateTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{CreateConsolidateTransaction()}{CreateConsolidateTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Create\+Consolidate\+Transaction (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{memo,  }\item[{bool}]{use\+Voted\+U\+T\+XO = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a transaction to combine as many U\+T\+X\+Os as possible until transaction size reaches the max size. 
+\begin{DoxyParams}{Parameters}
+{\em memo} & input memo attribute for describing. \\
+\hline
+{\em use\+Voted\+U\+T\+XO} & If true, all voted U\+T\+XO will be picked. Otherwise, any voted U\+T\+XO will not be picked. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return the content of transaction in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a98b9d94e4424f2a5085a74b8ca22ac51}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a98b9d94e4424f2a5085a74b8ca22ac51}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!CreateTransaction@{CreateTransaction}}
+\index{CreateTransaction@{CreateTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{CreateTransaction()}{CreateTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Create\+Transaction (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{from\+Address,  }\item[{const std\+::string \&}]{to\+Address,  }\item[{const std\+::string \&}]{amount,  }\item[{const std\+::string \&}]{memo,  }\item[{bool}]{use\+Voted\+U\+T\+XO = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a normal transaction and return the content of transaction in json format. 
+\begin{DoxyParams}{Parameters}
+{\em from\+Address} & specify which address we want to spend, or just input empty string to let wallet choose U\+T\+X\+Os automatically. \\
+\hline
+{\em to\+Address} & specify which address we want to send. \\
+\hline
+{\em amount} & specify amount we want to send. \\
+\hline
+{\em memo} & input memo attribute for describing. \\
+\hline
+{\em use\+Voted\+U\+T\+XO} & If true, all voted U\+T\+XO will be picked. Otherwise, any voted U\+T\+XO will not be picked. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return the content of transaction in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_adc9af910ff76a7ff72f95056cc226ebd}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_adc9af910ff76a7ff72f95056cc226ebd}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetAllAddress@{GetAllAddress}}
+\index{GetAllAddress@{GetAllAddress}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetAllAddress()}{GetAllAddress()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+All\+Address (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{start,  }\item[{uint32\+\_\+t}]{count }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all created addresses in json format. The parameters of start and count are used for purpose of paging. 
+\begin{DoxyParams}{Parameters}
+{\em start} & specify start index of all addresses list. \\
+\hline
+{\em count} & specify count of addresses we need. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+addresses in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a6431602472b33068d09df8c833fcfbcf}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a6431602472b33068d09df8c833fcfbcf}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetAllCoinBaseTransaction@{GetAllCoinBaseTransaction}}
+\index{GetAllCoinBaseTransaction@{GetAllCoinBaseTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetAllCoinBaseTransaction()}{GetAllCoinBaseTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+All\+Coin\+Base\+Transaction (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{start,  }\item[{uint32\+\_\+t}]{count,  }\item[{const std\+::string \&}]{tx\+ID }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all coinbase transactions sorted by descent (newest first). 
+\begin{DoxyParams}{Parameters}
+{\em start} & specify start index of all transactions list. \\
+\hline
+{\em count} & specify count of transactions we need. \\
+\hline
+{\em tx\+ID} & the filter can be transaction ID or empty. If empty, all transactions shall be qualified. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+transaction\mbox{[}s\mbox{]} in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac9890bb93968b860fb1392c02122ec73}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ac9890bb93968b860fb1392c02122ec73}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetAllTransaction@{GetAllTransaction}}
+\index{GetAllTransaction@{GetAllTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetAllTransaction()}{GetAllTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+All\+Transaction (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{start,  }\item[{uint32\+\_\+t}]{count,  }\item[{const std\+::string \&}]{address\+Or\+Txid }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all qualified normal transactions sorted by descent (newest first). 
+\begin{DoxyParams}{Parameters}
+{\em start} & specify start index of all transactions list. \\
+\hline
+{\em count} & specify count of transactions we need. \\
+\hline
+{\em address\+Or\+Txid} & filter word which can be an address or a transaction id, if empty all transactions shall be qualified. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+All qualified transactions in json format. \{\char`\"{}\+Max\+Count\char`\"{}\+:3,\char`\"{}\+Transactions\char`\"{}\+:\mbox{[}\{\char`\"{}\+Amount\char`\"{}\+:\char`\"{}20000\char`\"{},\char`\"{}\+Confirm\+Status\char`\"{}\+:\char`\"{}6+\char`\"{},\char`\"{}\+Direction\char`\"{}\+:\char`\"{}\+Received\char`\"{},\char`\"{}\+Height\char`\"{}\+:172570,\char`\"{}\+Status\char`\"{}\+:\char`\"{}\+Confirmed\char`\"{},\char`\"{}\+Timestamp\char`\"{}\+:1557910458,\char`\"{}\+Tx\+Hash\char`\"{}\+:\char`\"{}ff454532e57837cbe04f56a7e43f4209b5eb61d5d2a43a016a769c60d21125b6\char`\"{},\char`\"{}\+Type\char`\"{}\+:6\},\{\char`\"{}\+Amount\char`\"{}\+:\char`\"{}10000\char`\"{},\char`\"{}\+Confirm\+Status\char`\"{}\+:\char`\"{}6+\char`\"{},\char`\"{}\+Direction\char`\"{}\+:\char`\"{}\+Received\char`\"{},\char`\"{}\+Height\char`\"{}\+:172569,\char`\"{}\+Status\char`\"{}\+:\char`\"{}\+Confirmed\char`\"{},\char`\"{}\+Timestamp\char`\"{}\+:1557909659,\char`\"{}\+Tx\+Hash\char`\"{}\+:\char`\"{}7253b2cefbac794b621b0080f0f5a4c27d5c91f65c83da75aad615062c42ac5a\char`\"{},\char`\"{}\+Type\char`\"{}\+:6\},\{\char`\"{}\+Amount\char`\"{}\+:\char`\"{}100000\char`\"{},\char`\"{}\+Confirm\+Status\char`\"{}\+:\char`\"{}6+\char`\"{},\char`\"{}\+Direction\char`\"{}\+:\char`\"{}\+Received\char`\"{},\char`\"{}\+Height\char`\"{}\+:172300,\char`\"{}\+Status\char`\"{}\+:\char`\"{}\+Confirmed\char`\"{},\char`\"{}\+Timestamp\char`\"{}\+:1557809019,\char`\"{}\+Tx\+Hash\char`\"{}\+:\char`\"{}7e53bb8fe1617bdb57f7346bcf7d2e9dfa6b5d3f3524d0695046389bea79dcd9\char`\"{},\char`\"{}\+Type\char`\"{}\+:6\}\mbox{]}\} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ad921c3ac5edd9aa9f12b09b77eb376f0}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_ad921c3ac5edd9aa9f12b09b77eb376f0}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetAllUTXOs@{GetAllUTXOs}}
+\index{GetAllUTXOs@{GetAllUTXOs}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetAllUTXOs()}{GetAllUTXOs()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+All\+U\+T\+X\+Os (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{start,  }\item[{uint32\+\_\+t}]{count,  }\item[{const std\+::string \&}]{address }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all U\+T\+XO list. Include locked and pending and deposit utxos. 
+\begin{DoxyParams}{Parameters}
+{\em start} & specify start index of all utxos list. \\
+\hline
+{\em count} & specify count of utxos we need. \\
+\hline
+{\em address} & to filter the specify address\textquotesingle{}s utxos. If empty, all utxo of all addresses wil be returned. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+return all utxo in json format 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a931ea21fe7c0f2c1beff12ea498ebb3d}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a931ea21fe7c0f2c1beff12ea498ebb3d}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetAssetInfo@{GetAssetInfo}}
+\index{GetAssetInfo@{GetAssetInfo}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetAssetInfo()}{GetAssetInfo()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Asset\+Info (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{asset\+ID }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get an asset details by specified asset ID 
+\begin{DoxyParams}{Parameters}
+{\em asset\+ID} & asset hex code from asset hash. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+asset info in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a856441e10542c17b11565f63275ae552}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a856441e10542c17b11565f63275ae552}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetBalance@{GetBalance}}
+\index{GetBalance@{GetBalance}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetBalance()}{GetBalance()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Balance (\begin{DoxyParamCaption}\item[{Balance\+Type}]{type = {\ttfamily Default} }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get sum of balances of all addresses according to balance type. \begin{DoxyReturn}{Returns}
+sum of balances. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a205650ed718bac3749dbc8305659282d}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a205650ed718bac3749dbc8305659282d}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetBalanceInfo@{GetBalanceInfo}}
+\index{GetBalanceInfo@{GetBalanceInfo}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetBalanceInfo()}{GetBalanceInfo()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Balance\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get balances of all addresses in json format. \begin{DoxyReturn}{Returns}
+balances of all addresses in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a53304489c6e922407bf00a5bb6075990}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a53304489c6e922407bf00a5bb6075990}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetBalanceWithAddress@{GetBalanceWithAddress}}
+\index{GetBalanceWithAddress@{GetBalanceWithAddress}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetBalanceWithAddress()}{GetBalanceWithAddress()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Balance\+With\+Address (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{address,  }\item[{Balance\+Type}]{type = {\ttfamily Default} }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get balance of only the specified address. 
+\begin{DoxyParams}{Parameters}
+{\em address} & is one of addresses created by current sub wallet. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+balance of specified address. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a66cd9e8cf56708a38f76e01f0562e2ad}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a66cd9e8cf56708a38f76e01f0562e2ad}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetBasicInfo@{GetBasicInfo}}
+\index{GetBasicInfo@{GetBasicInfo}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetBasicInfo()}{GetBasicInfo()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Basic\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Here is a example of hd account wallet basic info\+: \{ \char`\"{}\+Info\char`\"{}\+:\{ \char`\"{}\+Account\char`\"{}\+:\{\char`\"{}\+M\char`\"{}\+:1,\char`\"{}\+N\char`\"{}\+:1,\char`\"{}\+Readonly\char`\"{}\+:false,\char`\"{}\+Single\+Address\char`\"{}\+:false,\char`\"{}\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{}\}, \char`\"{}\+Coin\+Index\char`\"{}\+:0 \}, \char`\"{}\+Chain\+I\+D\char`\"{}\+:\char`\"{}\+E\+L\+A\char`\"{} \}
+
+\{ \char`\"{}\+Info\char`\"{}\+:\{ \char`\"{}\+Account\char`\"{}\+:\{\char`\"{}\+M\char`\"{}\+:1,\char`\"{}\+N\char`\"{}\+:1,\char`\"{}\+Readonly\char`\"{}\+:false,\char`\"{}\+Single\+Address\char`\"{}\+:false,\char`\"{}\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{}\}, \char`\"{}\+Coin\+Index\char`\"{}\+:1 \}, \char`\"{}\+Chain\+I\+D\char`\"{}\+:\char`\"{}\+I\+D\+Chain\char`\"{} \}
+
+\{ \char`\"{}\+Info\char`\"{}\+:\{ \char`\"{}\+Account\char`\"{}\+:\{\char`\"{}\+M\char`\"{}\+:1,\char`\"{}\+N\char`\"{}\+:1,\char`\"{}\+Readonly\char`\"{}\+:false,\char`\"{}\+Single\+Address\char`\"{}\+:false,\char`\"{}\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{}\}, \char`\"{}\+Coin\+Index\char`\"{}\+:2 \}, \char`\"{}\+Chain\+I\+D\char`\"{}\+:\char`\"{}\+Token\+Chain\char`\"{} \}
+
+\begin{DoxyReturn}{Returns}
+basic information of current master wallet. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a32ec971822ede19445c7389c3abc219e}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a32ec971822ede19445c7389c3abc219e}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetChainID@{GetChainID}}
+\index{GetChainID@{GetChainID}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetChainID()}{GetChainID()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Chain\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get the sub wallet chain id. \begin{DoxyReturn}{Returns}
+sub wallet chain id. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a942e12e759ec948f862e8511f7876c45}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a942e12e759ec948f862e8511f7876c45}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetOwnerPublicKeyRing@{GetOwnerPublicKeyRing}}
+\index{GetOwnerPublicKeyRing@{GetOwnerPublicKeyRing}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetOwnerPublicKeyRing()}{GetOwnerPublicKeyRing()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Owner\+Public\+Key\+Ring (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get public key ring of yourself publickey ring \{\char`\"{}x\+Pub\+Key\char`\"{}\+:{\itshape {\bfseries{,\char`\"{}request\+Pub\+Key\char`\"{}\+:}}}"\} \begin{DoxyReturn}{Returns}
+Public\+Key\+Ring of json format 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a448309ea8c06f855688b7bb5231b4d76}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a448309ea8c06f855688b7bb5231b4d76}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!GetTransactionSignedInfo@{GetTransactionSignedInfo}}
+\index{GetTransactionSignedInfo@{GetTransactionSignedInfo}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{GetTransactionSignedInfo()}{GetTransactionSignedInfo()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Get\+Transaction\+Signed\+Info (\begin{DoxyParamCaption}\item[{const nlohmann\+::json \&}]{tx }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get signers already signed specified transaction. 
+\begin{DoxyParams}{Parameters}
+{\em tx} & a signed transaction to find signed signers. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Signed signers in json format. An example of result will be displayed as follows\+:
+\end{DoxyReturn}
+\mbox{[}\{\char`\"{}\+M\char`\"{}\+:3,\char`\"{}\+N\char`\"{}\+:4,\char`\"{}\+Sign\+Type\char`\"{}\+:\char`\"{}\+Multi\+Sign\char`\"{},\char`\"{}\+Signers\char`\"{}\+:\mbox{[}\char`\"{}02753416fc7c1fb43c91e29622e378cd16243b53577ec971c6c3624a775722491a\char`\"{},\char`\"{}0370a77a257aa81f46629865eb8f3ca9cb052fcfd874e8648cfbea1fbf071b0280\char`\"{},\char`\"{}030f5bdbee5e62f035f19153c5c32966e0fc72e419c2b4867ba533c43340c86b78\char`\"{}\mbox{]}\}\mbox{]} or \mbox{[}\{\char`\"{}\+Sign\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{},\char`\"{}\+Signers\char`\"{}\+:\mbox{[}\char`\"{}0207d8bc14c4bdd79ea4a30818455f705bcc9e17a4b843a5f8f4a95aa21fb03d77\char`\"{}\mbox{]}\},\{\char`\"{}\+Sign\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{},\char`\"{}\+Signers\char`\"{}\+:\mbox{[}\char`\"{}02a58d1c4e4993572caf0133ece4486533261e0e44fb9054b1ea7a19842c35300e\char`\"{}\mbox{]}\}\mbox{]} \mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a061e513cdc4e027dae3484918c2c1d30}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a061e513cdc4e027dae3484918c2c1d30}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!PublishTransaction@{PublishTransaction}}
+\index{PublishTransaction@{PublishTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{PublishTransaction()}{PublishTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Publish\+Transaction (\begin{DoxyParamCaption}\item[{const nlohmann\+::json \&}]{signed\+Tx }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Publish a transaction to p2p network. 
+\begin{DoxyParams}{Parameters}
+{\em signed\+Tx} & content of transaction in json format. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Sent result in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a9b36d325049f9493abba76efd4749f13}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a9b36d325049f9493abba76efd4749f13}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!RemoveCallback@{RemoveCallback}}
+\index{RemoveCallback@{RemoveCallback}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{RemoveCallback()}{RemoveCallback()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Remove\+Callback (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}{I\+Sub\+Wallet\+Callback}} $\ast$}]{sub\+Callback }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Remove a sub wallet callback object listened to current sub wallet. 
+\begin{DoxyParams}{Parameters}
+{\em sub\+Callback} & is a pointer who want to listen events of current sub wallet. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a951644b524bf12751cf9a0d585f17692}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a951644b524bf12751cf9a0d585f17692}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!Sign@{Sign}}
+\index{Sign@{Sign}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{Sign()}{Sign()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Sign (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Sign message through root private key of the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em message} & need to signed, it should not be empty. \\
+\hline
+{\em pay\+Password} & use to decrypt the root private key temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+signed data of the message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a1ff4a028d515520be092944aa22cf107}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a1ff4a028d515520be092944aa22cf107}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!SignTransaction@{SignTransaction}}
+\index{SignTransaction@{SignTransaction}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{SignTransaction()}{SignTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Sign\+Transaction (\begin{DoxyParamCaption}\item[{const nlohmann\+::json \&}]{created\+Tx,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Sign a transaction or append sign to a multi-\/sign transaction and return the content of transaction in json format. 
+\begin{DoxyParams}{Parameters}
+{\em created\+Tx} & content of transaction in json format. \\
+\hline
+{\em pay\+Password} & use to decrypt the root private key temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return the content of transaction in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a736b5b873ee4d360f54dff6e27d3a1e8}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a736b5b873ee4d360f54dff6e27d3a1e8}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!SyncStart@{SyncStart}}
+\index{SyncStart@{SyncStart}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{SyncStart()}{SyncStart()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Sync\+Start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Start sync of P2P network \mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a3a2efbad8971bfa67cd063bc09d0ec06}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_a3a2efbad8971bfa67cd063bc09d0ec06}} 
+\index{Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}!SyncStop@{SyncStop}}
+\index{SyncStop@{SyncStop}!Elastos::ElaWallet::ISubWallet@{Elastos::ElaWallet::ISubWallet}}
+\doxysubsubsection{\texorpdfstring{SyncStop()}{SyncStop()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+::\+Sync\+Stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Stop sync of P2P network 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+Sub\+Wallet.\+h\end{DoxyCompactItemize}

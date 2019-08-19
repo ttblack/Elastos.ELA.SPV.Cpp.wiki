@@ -1,0 +1,193 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+Master\+Wallet Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac3fafd4e4ff836f9a1f7bdc5b135617a}{$\sim$\+I\+Master\+Wallet}} () noexcept
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a64c473e8b287ab7dba7e96a37b03fc86}{Get\+ID}} () const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a30801601cd64d295a0305ec7b42a4cb5}{Get\+Basic\+Info}} () const =0
+\item 
+virtual std\+::vector$<$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}} $\ast$ $>$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_aa01de7f29083daf1036927b205187479}{Get\+All\+Sub\+Wallets}} () const =0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a70e0bd921c6435af2fc0983ad28be296}{Create\+Sub\+Wallet}} (const std\+::string \&chain\+ID, uint64\+\_\+t fee\+Per\+KB)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a3a763b2f5883bc42143d03dbf599bee5}{Destroy\+Wallet}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}} $\ast$wallet)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a85625fce2c9ad9ef333b6e1da2db0a28}{Get\+Owner\+Public\+Key\+Ring}} () const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_adebe0430a67e0f065717f93a4b6e26f7}{Get\+Public\+Key\+Ring}} () const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a96126c1f2aa17244d645e3cf6df58a46}{Sign}} (const std\+::string \&message, const std\+::string \&pay\+Password)=0
+\item 
+virtual bool \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac0a1fa5d70183924c0b02b22da39a763}{Check\+Sign}} (const std\+::string \&public\+Key, const std\+::string \&message, const std\+::string \&signature)=0
+\item 
+virtual bool \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6ed86a39d44c560615722cf47a6558e4}{Is\+Address\+Valid}} (const std\+::string \&address) const =0
+\item 
+virtual std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6c108759fe3f08979941490c9ebbdc9e}{Get\+Supported\+Chains}} () const =0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a57d1b7b3379457a2bd4c2aa4de0877e4}{Change\+Password}} (const std\+::string \&old\+Password, const std\+::string \&new\+Password)=0
+\item 
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_abe59c4544031df0afd7f5b29497b321b}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_abe59c4544031df0afd7f5b29497b321b}} 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_agent}{I\+I\+D\+Agent}} $\ast$ {\bfseries Get\+I\+I\+D\+Agent} ()=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac3fafd4e4ff836f9a1f7bdc5b135617a}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac3fafd4e4ff836f9a1f7bdc5b135617a}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!````~IMasterWallet@{$\sim$IMasterWallet}}
+\index{````~IMasterWallet@{$\sim$IMasterWallet}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{$\sim$IMasterWallet()}{~IMasterWallet()}}
+{\footnotesize\ttfamily virtual Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::$\sim$\+I\+Master\+Wallet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}, {\ttfamily [noexcept]}}
+
+Virtual destructor. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a57d1b7b3379457a2bd4c2aa4de0877e4}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a57d1b7b3379457a2bd4c2aa4de0877e4}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!ChangePassword@{ChangePassword}}
+\index{ChangePassword@{ChangePassword}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{ChangePassword()}{ChangePassword()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Change\+Password (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{old\+Password,  }\item[{const std\+::string \&}]{new\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Change pay password which encrypted private key and other important data in memory. 
+\begin{DoxyParams}{Parameters}
+{\em old\+Password} & the old pay password. \\
+\hline
+{\em new\+Password} & new pay password. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac0a1fa5d70183924c0b02b22da39a763}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_ac0a1fa5d70183924c0b02b22da39a763}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!CheckSign@{CheckSign}}
+\index{CheckSign@{CheckSign}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{CheckSign()}{CheckSign()}}
+{\footnotesize\ttfamily virtual bool Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Check\+Sign (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{public\+Key,  }\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{signature }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Verify signature by public key and raw message. This method can check signatures signed by any private keys not just the root private key of the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em public\+Key} & belong to the private key signed the signature. \\
+\hline
+{\em message} & raw data. \\
+\hline
+{\em signature} & signed data by a private key that correspond to the public key. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true or false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a70e0bd921c6435af2fc0983ad28be296}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a70e0bd921c6435af2fc0983ad28be296}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!CreateSubWallet@{CreateSubWallet}}
+\index{CreateSubWallet@{CreateSubWallet}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{CreateSubWallet()}{CreateSubWallet()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Create\+Sub\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{chain\+ID,  }\item[{uint64\+\_\+t}]{fee\+Per\+KB }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a sub wallet by specifying wallet type. 
+\begin{DoxyParams}{Parameters}
+{\em chain\+ID} & unique identity of a sub wallet. Chain id should not be empty. \\
+\hline
+{\em fee\+Per\+Kb} & specify fee per kb to calculate fee by size of transaction. Fee per key default set to zero so that sub wallet will calculate by default \char`\"{}fee rate\char`\"{}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of sub wallet interface. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a3a763b2f5883bc42143d03dbf599bee5}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a3a763b2f5883bc42143d03dbf599bee5}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!DestroyWallet@{DestroyWallet}}
+\index{DestroyWallet@{DestroyWallet}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{DestroyWallet()}{DestroyWallet()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Destroy\+Wallet (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}} $\ast$}]{wallet }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Destroy a sub wallet created by the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em wallet} & sub wallet object, should created by the master wallet. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_aa01de7f29083daf1036927b205187479}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_aa01de7f29083daf1036927b205187479}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetAllSubWallets@{GetAllSubWallets}}
+\index{GetAllSubWallets@{GetAllSubWallets}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetAllSubWallets()}{GetAllSubWallets()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet}{I\+Sub\+Wallet}} $\ast$$>$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+All\+Sub\+Wallets (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get wallet existing sub wallets. \begin{DoxyReturn}{Returns}
+existing sub wallets by array. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a30801601cd64d295a0305ec7b42a4cb5}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a30801601cd64d295a0305ec7b42a4cb5}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetBasicInfo@{GetBasicInfo}}
+\index{GetBasicInfo@{GetBasicInfo}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetBasicInfo()}{GetBasicInfo()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+Basic\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Here is a example of standard wallet basic info\+: \{\char`\"{}\+M\char`\"{}\+:1,\char`\"{}\+N\char`\"{}\+:1,\char`\"{}\+Readonly\char`\"{}\+:false,\char`\"{}\+Single\+Address\char`\"{}\+:false,\char`\"{}\+Type\char`\"{}\+:\char`\"{}\+Standard\char`\"{}\} \begin{DoxyReturn}{Returns}
+basic information of current master wallet. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a64c473e8b287ab7dba7e96a37b03fc86}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a64c473e8b287ab7dba7e96a37b03fc86}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetID@{GetID}}
+\index{GetID@{GetID}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetID()}{GetID()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+ID (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get the master wallet id. \begin{DoxyReturn}{Returns}
+master wallet id. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a85625fce2c9ad9ef333b6e1da2db0a28}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a85625fce2c9ad9ef333b6e1da2db0a28}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetOwnerPublicKeyRing@{GetOwnerPublicKeyRing}}
+\index{GetOwnerPublicKeyRing@{GetOwnerPublicKeyRing}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetOwnerPublicKeyRing()}{GetOwnerPublicKeyRing()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+Owner\+Public\+Key\+Ring (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get public key ring of current wallet \{\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+C\+Lgv\+Y\+Fxzq\+H\+D\+J\+C\+Wy\+G\+D\+C\+R\+Qzc5cw\+C\+Fp4\+H\+J6\+Qu\+V\+Js\+A\+Zq\+U\+Rxm\+W9\+Q\+K\+W\+Q7h\+V\+Kz\+Z\+Ea\+Hg\+C\+Q\+W\+Cq1a\+Ntqm\+E4y\+Q63\+Yh7fr\+X\+W\+U\+W3\+Lf\+Lu\+J\+W\+Bt\+Dtsnd\+Gyx\+A\+Qg\char`\"{},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}03ec571bba042036f93c17c2507f6b03f82d5b364e525715c40f16f723d4e5fac1\char`\"{}\} \begin{DoxyReturn}{Returns}
+Public\+Key\+Ring of json format 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_adebe0430a67e0f065717f93a4b6e26f7}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_adebe0430a67e0f065717f93a4b6e26f7}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetPublicKeyRing@{GetPublicKeyRing}}
+\index{GetPublicKeyRing@{GetPublicKeyRing}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetPublicKeyRing()}{GetPublicKeyRing()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+Public\+Key\+Ring (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all public key ring of current wallet \mbox{[}\{\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+C\+Lgv\+Y\+Fxzq\+H\+D\+J\+C\+Wy\+G\+D\+C\+R\+Qzc5cw\+C\+Fp4\+H\+J6\+Qu\+V\+Js\+A\+Zq\+U\+Rxm\+W9\+Q\+K\+W\+Q7h\+V\+Kz\+Z\+Ea\+Hg\+C\+Q\+W\+Cq1a\+Ntqm\+E4y\+Q63\+Yh7fr\+X\+W\+U\+W3\+Lf\+Lu\+J\+W\+Bt\+Dtsnd\+Gyx\+A\+Qg\char`\"{},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}03ec571bba042036f93c17c2507f6b03f82d5b364e525715c40f16f723d4e5fac1\char`\"{}\}\mbox{]} \begin{DoxyReturn}{Returns}
+Public\+Key\+Ring of json format 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6c108759fe3f08979941490c9ebbdc9e}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6c108759fe3f08979941490c9ebbdc9e}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!GetSupportedChains@{GetSupportedChains}}
+\index{GetSupportedChains@{GetSupportedChains}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{GetSupportedChains()}{GetSupportedChains()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$std\+::string$>$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Get\+Supported\+Chains (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get all chain ids of supported chains. \begin{DoxyReturn}{Returns}
+a list of chain id. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6ed86a39d44c560615722cf47a6558e4}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a6ed86a39d44c560615722cf47a6558e4}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!IsAddressValid@{IsAddressValid}}
+\index{IsAddressValid@{IsAddressValid}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{IsAddressValid()}{IsAddressValid()}}
+{\footnotesize\ttfamily virtual bool Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Is\+Address\+Valid (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{address }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Verify an address which can be normal, multi-\/sign, cross chain, or id address. 
+\begin{DoxyParams}{Parameters}
+{\em address} & to be verified. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if valid, otherwise return false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a96126c1f2aa17244d645e3cf6df58a46}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_a96126c1f2aa17244d645e3cf6df58a46}} 
+\index{Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}!Sign@{Sign}}
+\index{Sign@{Sign}!Elastos::ElaWallet::IMasterWallet@{Elastos::ElaWallet::IMasterWallet}}
+\doxysubsubsection{\texorpdfstring{Sign()}{Sign()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+::\+Sign (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Sign message through root private key of the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em message} & need to signed, it should not be empty. \\
+\hline
+{\em pay\+Password} & use to decrypt the root private key temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+signed data of the message. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+Master\+Wallet.\+h\end{DoxyCompactItemize}

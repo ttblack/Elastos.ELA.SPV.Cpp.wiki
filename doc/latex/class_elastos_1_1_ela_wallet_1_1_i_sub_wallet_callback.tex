@@ -1,0 +1,107 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+Sub\+Wallet\+Callback Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback}\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a50f4ba63172e6c8a3966668a96b186ef}{On\+Transaction\+Status\+Changed}} (const std\+::string \&txid, const std\+::string \&status, const nlohmann\+::json \&desc, uint32\+\_\+t confirms)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a8f31f8b7b06c328986ee287893974476}{On\+Block\+Sync\+Progress}} (uint32\+\_\+t current\+Block\+Height, uint32\+\_\+t estimated\+Height, time\+\_\+t last\+Block\+Time)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a3989f8d174bb456f2d62c115de7d56ff}{On\+Balance\+Changed}} (const std\+::string \&asset, const std\+::string \&balance)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_af4a014830f509ef79d0302c1d013bf35}{On\+Tx\+Published}} (const std\+::string \&hash, const nlohmann\+::json \&result)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a588a5cba5a3f33d8cd53b3768e91af2b}{On\+Asset\+Registered}} (const std\+::string \&asset, const nlohmann\+::json \&info)=0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_aaa22d7949d80c4bdd7ddf07f0315fa09}{On\+Connect\+Status\+Changed}} (const std\+::string \&status)=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a588a5cba5a3f33d8cd53b3768e91af2b}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a588a5cba5a3f33d8cd53b3768e91af2b}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnAssetRegistered@{OnAssetRegistered}}
+\index{OnAssetRegistered@{OnAssetRegistered}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnAssetRegistered()}{OnAssetRegistered()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Asset\+Registered (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{asset,  }\item[{const nlohmann\+::json \&}]{info }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when a new asset registered. 
+\begin{DoxyParams}{Parameters}
+{\em asset} & ID. \\
+\hline
+{\em information} & of asset. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a3989f8d174bb456f2d62c115de7d56ff}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a3989f8d174bb456f2d62c115de7d56ff}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnBalanceChanged@{OnBalanceChanged}}
+\index{OnBalanceChanged@{OnBalanceChanged}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnBalanceChanged()}{OnBalanceChanged()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Balance\+Changed (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{asset,  }\item[{const std\+::string \&}]{balance }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when balance changed. 
+\begin{DoxyParams}{Parameters}
+{\em asset} & ID. \\
+\hline
+{\em balance} & after changed. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a8f31f8b7b06c328986ee287893974476}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a8f31f8b7b06c328986ee287893974476}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnBlockSyncProgress@{OnBlockSyncProgress}}
+\index{OnBlockSyncProgress@{OnBlockSyncProgress}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnBlockSyncProgress()}{OnBlockSyncProgress()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Block\+Sync\+Progress (\begin{DoxyParamCaption}\item[{uint32\+\_\+t}]{current\+Block\+Height,  }\item[{uint32\+\_\+t}]{estimated\+Height,  }\item[{time\+\_\+t}]{last\+Block\+Time }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when best block chain height increased. This callback could be used to show progress. 
+\begin{DoxyParams}{Parameters}
+{\em current\+Block\+Height} & is the of current block when callback fired. \\
+\hline
+{\em estimated\+Height} & is max height of blockchain. \\
+\hline
+{\em last\+Block\+Time} & timestamp of the last block. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_aaa22d7949d80c4bdd7ddf07f0315fa09}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_aaa22d7949d80c4bdd7ddf07f0315fa09}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnConnectStatusChanged@{OnConnectStatusChanged}}
+\index{OnConnectStatusChanged@{OnConnectStatusChanged}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnConnectStatusChanged()}{OnConnectStatusChanged()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Connect\+Status\+Changed (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{status }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when status of connection changed. 
+\begin{DoxyParams}{Parameters}
+{\em status} & value can be one of below\+: \char`\"{}\+Connecting\char`\"{}, \char`\"{}\+Connected\char`\"{}, \char`\"{}\+Disconnected\char`\"{} \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a50f4ba63172e6c8a3966668a96b186ef}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_a50f4ba63172e6c8a3966668a96b186ef}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnTransactionStatusChanged@{OnTransactionStatusChanged}}
+\index{OnTransactionStatusChanged@{OnTransactionStatusChanged}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnTransactionStatusChanged()}{OnTransactionStatusChanged()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Transaction\+Status\+Changed (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{txid,  }\item[{const std\+::string \&}]{status,  }\item[{const nlohmann\+::json \&}]{desc,  }\item[{uint32\+\_\+t}]{confirms }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when status of a transaction changed. 
+\begin{DoxyParams}{Parameters}
+{\em txid} & indicate hash of the transaction. \\
+\hline
+{\em status} & can be \char`\"{}\+Added\char`\"{}, \char`\"{}\+Deleted\char`\"{} or \char`\"{}\+Updated\char`\"{}. \\
+\hline
+{\em desc} & is an detail description of transaction status. \\
+\hline
+{\em confirms} & is confirm count util this callback fired. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_af4a014830f509ef79d0302c1d013bf35}\label{class_elastos_1_1_ela_wallet_1_1_i_sub_wallet_callback_af4a014830f509ef79d0302c1d013bf35}} 
+\index{Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}!OnTxPublished@{OnTxPublished}}
+\index{OnTxPublished@{OnTxPublished}!Elastos::ElaWallet::ISubWalletCallback@{Elastos::ElaWallet::ISubWalletCallback}}
+\doxysubsubsection{\texorpdfstring{OnTxPublished()}{OnTxPublished()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Sub\+Wallet\+Callback\+::\+On\+Tx\+Published (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{hash,  }\item[{const nlohmann\+::json \&}]{result }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Callback method fired when tx published. 
+\begin{DoxyParams}{Parameters}
+{\em hash} & of published tx. \\
+\hline
+{\em result} & in json format. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+Sub\+Wallet\+Callback.\+h\end{DoxyCompactItemize}

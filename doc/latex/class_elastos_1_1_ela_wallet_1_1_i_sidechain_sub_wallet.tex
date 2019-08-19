@@ -1,0 +1,63 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+Sidechain\+Sub\+Wallet Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet}\index{Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}}
+Inheritance diagram for Elastos\+::Ela\+Wallet\+::I\+Sidechain\+Sub\+Wallet\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_abf323768a35ef28a43ddc16ff3cdcb6d}{$\sim$\+I\+Sidechain\+Sub\+Wallet}} () noexcept
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a0ffc4c40390bc4b2cb1952d4a9245f58}{Create\+Withdraw\+Transaction}} (const std\+::string \&from\+Address, const std\+::string \&amount, const std\+::string \&main\+Chain\+Address, const std\+::string \&memo)=0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a83a4c175fddf87e4188fcbafb88bc971}{Get\+Genesis\+Address}} () const =0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_abf323768a35ef28a43ddc16ff3cdcb6d}\label{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_abf323768a35ef28a43ddc16ff3cdcb6d}} 
+\index{Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}!````~ISidechainSubWallet@{$\sim$ISidechainSubWallet}}
+\index{````~ISidechainSubWallet@{$\sim$ISidechainSubWallet}!Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}}
+\doxysubsubsection{\texorpdfstring{$\sim$ISidechainSubWallet()}{~ISidechainSubWallet()}}
+{\footnotesize\ttfamily virtual Elastos\+::\+Ela\+Wallet\+::\+I\+Sidechain\+Sub\+Wallet\+::$\sim$\+I\+Sidechain\+Sub\+Wallet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}, {\ttfamily [noexcept]}}
+
+Virtual destructor. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a0ffc4c40390bc4b2cb1952d4a9245f58}\label{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a0ffc4c40390bc4b2cb1952d4a9245f58}} 
+\index{Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}!CreateWithdrawTransaction@{CreateWithdrawTransaction}}
+\index{CreateWithdrawTransaction@{CreateWithdrawTransaction}!Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}}
+\doxysubsubsection{\texorpdfstring{CreateWithdrawTransaction()}{CreateWithdrawTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Sidechain\+Sub\+Wallet\+::\+Create\+Withdraw\+Transaction (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{from\+Address,  }\item[{const std\+::string \&}]{amount,  }\item[{const std\+::string \&}]{main\+Chain\+Address,  }\item[{const std\+::string \&}]{memo }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a withdraw transaction and return the content of transaction in json format. Note that {\ttfamily amount} should greater than sum of {\ttfamily so} that we will leave enough fee for mainchain. 
+\begin{DoxyParams}{Parameters}
+{\em from\+Address} & specify which address we want to spend, or just input empty string to let wallet choose U\+T\+X\+Os automatically. \\
+\hline
+{\em amount} & specify amount we want to send. \\
+\hline
+{\em main\+Chain\+Address} & mainchain address. \\
+\hline
+{\em memo} & input memo attribute for describing. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return the content of transaction in json format. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a83a4c175fddf87e4188fcbafb88bc971}\label{class_elastos_1_1_ela_wallet_1_1_i_sidechain_sub_wallet_a83a4c175fddf87e4188fcbafb88bc971}} 
+\index{Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}!GetGenesisAddress@{GetGenesisAddress}}
+\index{GetGenesisAddress@{GetGenesisAddress}!Elastos::ElaWallet::ISidechainSubWallet@{Elastos::ElaWallet::ISidechainSubWallet}}
+\doxysubsubsection{\texorpdfstring{GetGenesisAddress()}{GetGenesisAddress()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Sidechain\+Sub\+Wallet\+::\+Get\+Genesis\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get genesis address of the side chain, the address is a special address will be set to to\+Address in Create\+Deposit\+Transaction. \begin{DoxyReturn}{Returns}
+genesis address of the side chain. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+Sidechain\+Sub\+Wallet.\+h\end{DoxyCompactItemize}

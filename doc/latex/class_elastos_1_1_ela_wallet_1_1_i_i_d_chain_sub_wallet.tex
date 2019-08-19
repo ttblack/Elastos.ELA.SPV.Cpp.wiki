@@ -1,0 +1,52 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+I\+D\+Chain\+Sub\+Wallet Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet}\index{Elastos::ElaWallet::IIDChainSubWallet@{Elastos::ElaWallet::IIDChainSubWallet}}
+Inheritance diagram for Elastos\+::Ela\+Wallet\+::I\+I\+D\+Chain\+Sub\+Wallet\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=3.000000cm]{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_a16c224075a6b66c0a41215537812b002}{$\sim$\+I\+I\+D\+Chain\+Sub\+Wallet}} () noexcept
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_aee3f6ba5ce333fc7f4f5a86bc453cb96}{Create\+I\+D\+Transaction}} (const std\+::string \&from\+Address, const nlohmann\+::json \&payload\+Json, const nlohmann\+::json \&program\+Json, const std\+::string \&memo)=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_a16c224075a6b66c0a41215537812b002}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_a16c224075a6b66c0a41215537812b002}} 
+\index{Elastos::ElaWallet::IIDChainSubWallet@{Elastos::ElaWallet::IIDChainSubWallet}!````~IIDChainSubWallet@{$\sim$IIDChainSubWallet}}
+\index{````~IIDChainSubWallet@{$\sim$IIDChainSubWallet}!Elastos::ElaWallet::IIDChainSubWallet@{Elastos::ElaWallet::IIDChainSubWallet}}
+\doxysubsubsection{\texorpdfstring{$\sim$IIDChainSubWallet()}{~IIDChainSubWallet()}}
+{\footnotesize\ttfamily virtual Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Chain\+Sub\+Wallet\+::$\sim$\+I\+I\+D\+Chain\+Sub\+Wallet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}, {\ttfamily [noexcept]}}
+
+Virtual destructor. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_aee3f6ba5ce333fc7f4f5a86bc453cb96}\label{class_elastos_1_1_ela_wallet_1_1_i_i_d_chain_sub_wallet_aee3f6ba5ce333fc7f4f5a86bc453cb96}} 
+\index{Elastos::ElaWallet::IIDChainSubWallet@{Elastos::ElaWallet::IIDChainSubWallet}!CreateIDTransaction@{CreateIDTransaction}}
+\index{CreateIDTransaction@{CreateIDTransaction}!Elastos::ElaWallet::IIDChainSubWallet@{Elastos::ElaWallet::IIDChainSubWallet}}
+\doxysubsubsection{\texorpdfstring{CreateIDTransaction()}{CreateIDTransaction()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+I\+D\+Chain\+Sub\+Wallet\+::\+Create\+I\+D\+Transaction (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{from\+Address,  }\item[{const nlohmann\+::json \&}]{payload\+Json,  }\item[{const nlohmann\+::json \&}]{program\+Json,  }\item[{const std\+::string \&}]{memo }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a id transaction and return the content of transaction in json format, this is a special transaction to register id related information on id chain. 
+\begin{DoxyParams}{Parameters}
+{\em from\+Address} & specify which address we want to spend, or just input empty string to let wallet choose U\+T\+X\+Os automatically. \\
+\hline
+{\em payload\+Json} & is payload for register id related information in json format, the content of payload should have Id, Path, Data\+Hash, Proof, and Sign. \\
+\hline
+{\em program\+Json} & is program data in json format, which contains redeem script of id (Code) and sign of the {\ttfamily payload\+Json} with id related private key (Parameter). \\
+\hline
+{\em memo} & input memo attribute for describing. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success return the content of transaction in json format. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+I\+D\+Chain\+Sub\+Wallet.\+h\end{DoxyCompactItemize}

@@ -1,0 +1,470 @@
+\hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager}{}\doxysection{Elastos\+::Ela\+Wallet\+::I\+Master\+Wallet\+Manager Class Reference}
+\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager}\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+Inheritance diagram for Elastos\+::Ela\+Wallet\+::I\+Master\+Wallet\+Manager\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a5ed265eedeb9d0a39d446ef73430c92f}{$\sim$\+I\+Master\+Wallet\+Manager}} () noexcept
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_af15726164b42985475351985b6e4a3cf}{Generate\+Mnemonic}} (const std\+::string \&language, int word\+Count=12) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab0d650d4b7653bf2b2c6e9c93dfd97ed}{Get\+Multi\+Sign\+Pub\+Key}} (const std\+::string \&phrase, const std\+::string \&phrase\+Password) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_aac65dda92cdc02dfe236af67d02368a0}{Get\+Multi\+Sign\+Pub\+Key}} (const std\+::string \&priv\+Key) const =0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ac15bf547941a0a5ac4d8d5ac87d679f0}{Create\+Master\+Wallet}} (const std\+::string \&master\+Wallet\+Id, const std\+::string \&mnemonic, const std\+::string \&phrase\+Password, const std\+::string \&pay\+Password, bool single\+Address)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab790dc478690080bad88449dece2b26b}{Create\+Multi\+Sign\+Master\+Wallet}} (const std\+::string \&master\+Wallet\+ID, const nlohmann\+::json \&public\+Key\+Rings, uint32\+\_\+t m, time\+\_\+t timestamp=0)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad479d204ce01935f571b76ab17a1f2b4}{Create\+Multi\+Sign\+Master\+Wallet}} (const std\+::string \&master\+Wallet\+Id, const std\+::string \&xprv, const std\+::string \&pay\+Password, const nlohmann\+::json \&public\+Key\+Rings, uint32\+\_\+t m, time\+\_\+t timestamp=0)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad2760a25537f0baf42722b2f4610d589}{Create\+Multi\+Sign\+Master\+Wallet}} (const std\+::string \&master\+Wallet\+Id, const std\+::string \&mnemonic, const std\+::string \&phrase\+Password, const std\+::string \&pay\+Password, const nlohmann\+::json \&public\+Key\+Rings, uint32\+\_\+t m, time\+\_\+t timestamp=0)=0
+\item 
+virtual std\+::vector$<$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ $>$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a75487405417ca4141342e7e658f0ad68}{Get\+All\+Master\+Wallets}} () const =0
+\item 
+virtual std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a60ac7d88eaccea4f7f6200422dde7cd8}{Get\+All\+Master\+Wallet\+Ids}} () const =0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a69d62ae01a6a03d94abbc58d51709995}{Get\+Master\+Wallet}} (const std\+::string \&master\+Wallet\+Id) const =0
+\item 
+virtual void \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a07005a16d21b0b1cd606a5f5786b2b02}{Destroy\+Wallet}} (const std\+::string \&master\+Wallet\+Id)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ae53d9bade191ea6536c3b9583d2c7925}{Import\+Wallet\+With\+Keystore}} (const std\+::string \&master\+Wallet\+Id, const nlohmann\+::json \&keystore\+Content, const std\+::string \&backup\+Password, const std\+::string \&pay\+Password)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a78bbe2c9b355e3566ed6dc0e8f78f4fa}{Import\+Wallet\+With\+Mnemonic}} (const std\+::string \&master\+Wallet\+ID, const std\+::string \&mnemonic, const std\+::string \&phrase\+Password, const std\+::string \&pay\+Password, bool single\+Address, time\+\_\+t timestamp=0)=0
+\item 
+virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$ \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a552e9f3aab22eef22bad847164277c36}{Import\+Readonly\+Wallet}} (const std\+::string \&master\+Wallet\+ID, const nlohmann\+::json \&wallet\+Json)=0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a8c9a25c53df7337419ddf36c364dcb58}{Export\+Wallet\+With\+Keystore}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$master\+Wallet, const std\+::string \&backup\+Password, const std\+::string \&pay\+Password) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7c90bd7aa9f395c6e40a5400d9b69b69}{Export\+Wallet\+With\+Mnemonic}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$master\+Wallet, const std\+::string \&pay\+Password) const =0
+\item 
+virtual nlohmann\+::json \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7e6e810a3dad41a025b7236f8fd301e6}{Export\+Readonly\+Wallet}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$master\+Wallet) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_acfcaa78b7e3e4ca0b862a27583faef5f}{Exportx\+Private\+Key}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$master\+Wallet, const std\+::string \&pay\+Passwd) const =0
+\item 
+virtual std\+::string \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a28393000f0d55a1984176792e826f01c}{Export\+Master\+Public\+Key}} (\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$master\+Wallet) const =0
+\item 
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a87d0361649744d6f4b8db1788f99e0b2}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a87d0361649744d6f4b8db1788f99e0b2}} 
+virtual std\+::string {\bfseries Get\+Version} () const =0
+\item 
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a024939d4fce4d8bc28f8e6381656497c}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a024939d4fce4d8bc28f8e6381656497c}} 
+virtual void {\bfseries Flush\+Data} ()=0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a5ed265eedeb9d0a39d446ef73430c92f}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a5ed265eedeb9d0a39d446ef73430c92f}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!````~IMasterWalletManager@{$\sim$IMasterWalletManager}}
+\index{````~IMasterWalletManager@{$\sim$IMasterWalletManager}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{$\sim$IMasterWalletManager()}{~IMasterWalletManager()}}
+{\footnotesize\ttfamily virtual Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::$\sim$\+I\+Master\+Wallet\+Manager (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}, {\ttfamily [noexcept]}}
+
+Virtual destructor 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ac15bf547941a0a5ac4d8d5ac87d679f0}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ac15bf547941a0a5ac4d8d5ac87d679f0}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!CreateMasterWallet@{CreateMasterWallet}}
+\index{CreateMasterWallet@{CreateMasterWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{CreateMasterWallet()}{CreateMasterWallet()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Create\+Master\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id,  }\item[{const std\+::string \&}]{mnemonic,  }\item[{const std\+::string \&}]{phrase\+Password,  }\item[{const std\+::string \&}]{pay\+Password,  }\item[{bool}]{single\+Address }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a new master wallet by mnemonic and phrase password, or return existing master wallet if current master wallet manager has the master wallet id. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+Id} & is the unique identification of a master wallet object. \\
+\hline
+{\em mnemonic} & use to generate seed which deriving the master private key and chain code. \\
+\hline
+{\em phrase\+Password} & combine with random seed to generate root key and chain code. Phrase password can be empty or between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em pay\+Password} & use to encrypt important things(such as private key) in memory. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em single\+Address} & single\+Address if true created wallet will have only one address inside, otherwise sub wallet will manager a chain of addresses for security. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a206b9d045b8f34ef71a0da78331452bd}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab790dc478690080bad88449dece2b26b}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab790dc478690080bad88449dece2b26b}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}}
+\index{CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{CreateMultiSignMasterWallet()}{CreateMultiSignMasterWallet()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Create\+Multi\+Sign\+Master\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+ID,  }\item[{const nlohmann\+::json \&}]{public\+Key\+Rings,  }\item[{uint32\+\_\+t}]{m,  }\item[{time\+\_\+t}]{timestamp = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a multi-\/sign master wallet by related co-\/signers, or return existing master wallet if current master wallet manager has the master wallet id. Note this creating method generate an readonly multi-\/sign account which can not append sign into a transaction. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+ID} & is the unique identification of a master wallet object. \\
+\hline
+{\em public\+Key\+Rings} & is an array of signers\textquotesingle{} public key. it\textquotesingle{}s as json fotmat like \{\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+C\+Lgv\+Y\+Fxzq\+H\+D\+J\+C\+Wy\+G\+D\+C\+R\+Qzc5cw\+C\+Fp4\+H\+J6\+Qu\+V\+Js\+A\+Zq\+U\+Rxm\+W9\+Q\+K\+W\+Q7h\+V\+Kz\+Z\+Ea\+Hg\+C\+Q\+W\+Cq1a\+Ntqm\+E4y\+Q63\+Yh7fr\+X\+W\+U\+W3\+Lf\+Lu\+J\+W\+Bt\+Dtsnd\+Gyx\+A\+Qg\char`\"{},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}03ec571bba042036f93c17c2507f6b03f82d5b364e525715c40f16f723d4e5fac1\char`\"{}\} \\
+\hline
+{\em m} & specify minimum count of signature to accomplish related transaction. \\
+\hline
+{\em timestamp} & the value of time in seconds since 1970-\/01-\/01 00\+:00\+:00. It means the time when the wallet contains the first transaction. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_abd3096839c26dd68b17a4f315bc52371}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad2760a25537f0baf42722b2f4610d589}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad2760a25537f0baf42722b2f4610d589}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}}
+\index{CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{CreateMultiSignMasterWallet()}{CreateMultiSignMasterWallet()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Create\+Multi\+Sign\+Master\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id,  }\item[{const std\+::string \&}]{mnemonic,  }\item[{const std\+::string \&}]{phrase\+Password,  }\item[{const std\+::string \&}]{pay\+Password,  }\item[{const nlohmann\+::json \&}]{public\+Key\+Rings,  }\item[{uint32\+\_\+t}]{m,  }\item[{time\+\_\+t}]{timestamp = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a multi-\/sign master wallet by private key and related co-\/signers, or return existing master wallet if current master wallet manager has the master wallet id. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+Id} & is the unique identification of a master wallet object. \\
+\hline
+{\em mnemonic} & use to generate seed which deriving the master private key and chain code. \\
+\hline
+{\em phrase\+Password} & combine with random seed to generate root key and chain code. Phrase password can be empty or between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em pay\+Password} & use to encrypt important things(such as private key) in memory. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em public\+Key\+Rings} & is an array of signers\textquotesingle{} public key. it\textquotesingle{}s as json fotmat like \{\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+C\+Lgv\+Y\+Fxzq\+H\+D\+J\+C\+Wy\+G\+D\+C\+R\+Qzc5cw\+C\+Fp4\+H\+J6\+Qu\+V\+Js\+A\+Zq\+U\+Rxm\+W9\+Q\+K\+W\+Q7h\+V\+Kz\+Z\+Ea\+Hg\+C\+Q\+W\+Cq1a\+Ntqm\+E4y\+Q63\+Yh7fr\+X\+W\+U\+W3\+Lf\+Lu\+J\+W\+Bt\+Dtsnd\+Gyx\+A\+Qg\char`\"{},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}03ec571bba042036f93c17c2507f6b03f82d5b364e525715c40f16f723d4e5fac1\char`\"{}\} \\
+\hline
+{\em m} & specify minimum count of signature to accomplish related transactions. \\
+\hline
+{\em timestamp} & the value of time in seconds since 1970-\/01-\/01 00\+:00\+:00. It means the time when the wallet contains the first transaction. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a1d5020af4013f6c26936addb840fa5f9}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad479d204ce01935f571b76ab17a1f2b4}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ad479d204ce01935f571b76ab17a1f2b4}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}}
+\index{CreateMultiSignMasterWallet@{CreateMultiSignMasterWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{CreateMultiSignMasterWallet()}{CreateMultiSignMasterWallet()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Create\+Multi\+Sign\+Master\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id,  }\item[{const std\+::string \&}]{xprv,  }\item[{const std\+::string \&}]{pay\+Password,  }\item[{const nlohmann\+::json \&}]{public\+Key\+Rings,  }\item[{uint32\+\_\+t}]{m,  }\item[{time\+\_\+t}]{timestamp = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Create a multi-\/sign master wallet by private key and related co-\/signers, or return existing master wallet if current master wallet manager has the master wallet id. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+Id} & is the unique identification of a master wallet object. \\
+\hline
+{\em xprv} & root extend private key of wallet. \\
+\hline
+{\em pay\+Password} & use to encrypt important things(such as private key) in memory. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em public\+Key\+Rings} & is an array of signers\textquotesingle{} public key. it\textquotesingle{}s as json fotmat like \{\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+C\+Lgv\+Y\+Fxzq\+H\+D\+J\+C\+Wy\+G\+D\+C\+R\+Qzc5cw\+C\+Fp4\+H\+J6\+Qu\+V\+Js\+A\+Zq\+U\+Rxm\+W9\+Q\+K\+W\+Q7h\+V\+Kz\+Z\+Ea\+Hg\+C\+Q\+W\+Cq1a\+Ntqm\+E4y\+Q63\+Yh7fr\+X\+W\+U\+W3\+Lf\+Lu\+J\+W\+Bt\+Dtsnd\+Gyx\+A\+Qg\char`\"{},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}03ec571bba042036f93c17c2507f6b03f82d5b364e525715c40f16f723d4e5fac1\char`\"{}\} \\
+\hline
+{\em m} & specify minimum count of signature to accomplish related transaction. \\
+\hline
+{\em timestamp} & the value of time in seconds since 1970-\/01-\/01 00\+:00\+:00. It means the time when the wallet contains the first transaction. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a0521ea0c0d0ad7eec66d00426200df51}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a07005a16d21b0b1cd606a5f5786b2b02}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a07005a16d21b0b1cd606a5f5786b2b02}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!DestroyWallet@{DestroyWallet}}
+\index{DestroyWallet@{DestroyWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{DestroyWallet()}{DestroyWallet()}}
+{\footnotesize\ttfamily virtual void Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Destroy\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Destroy a master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface create or imported by wallet factory object. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a80a81764b0da7a1698e4b53111af4881}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a28393000f0d55a1984176792e826f01c}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a28393000f0d55a1984176792e826f01c}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ExportMasterPublicKey@{ExportMasterPublicKey}}
+\index{ExportMasterPublicKey@{ExportMasterPublicKey}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ExportMasterPublicKey()}{ExportMasterPublicKey()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Export\+Master\+Public\+Key (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$}]{master\+Wallet }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Export master public key. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface created or imported by wallet factory object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+master public key 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a9415f16db0c576c9f6af9a4d04962fd7}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7e6e810a3dad41a025b7236f8fd301e6}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7e6e810a3dad41a025b7236f8fd301e6}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ExportReadonlyWallet@{ExportReadonlyWallet}}
+\index{ExportReadonlyWallet@{ExportReadonlyWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ExportReadonlyWallet()}{ExportReadonlyWallet()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Export\+Readonly\+Wallet (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$}]{master\+Wallet }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Export wallet info except private keys. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface created or imported by wallet factory object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return public keys of readonly(watch) wallet.
+\end{DoxyReturn}
+example of return json\+: \{\char`\"{}\+Coin\+Info\+List\char`\"{}\+:\mbox{[}\{\char`\"{}\+Chain\+I\+D\char`\"{}\+:\char`\"{}\+E\+L\+A\char`\"{},\char`\"{}\+Earliest\+Peer\+Time\char`\"{}\+:1561716528,\char`\"{}\+Fee\+Per\+K\+B\char`\"{}\+:10000,\char`\"{}\+Visible\+Assets\char`\"{}\+:\mbox{[}\char`\"{}a3d0eaa466df74983b5d7c543de6904f4c9418ead5ffd6d25814234a96db37b0\char`\"{}\mbox{]}\}\mbox{]},\char`\"{}\+Owner\+Pub\+Key\char`\"{}\+:\char`\"{}03d916c2072fd8fb57224e9747e0f1e36a2c117689cedf39e0132f3cb4f8ee673d\char`\"{},\char`\"{}\+Single\+Address\char`\"{}\+:false,\char`\"{}m\char`\"{}\+:1,\char`\"{}mnemonic\+Has\+Passphrase\char`\"{}\+:false,\char`\"{}n\char`\"{}\+:1,\char`\"{}network\char`\"{}\+:\char`\"{}\char`\"{},\char`\"{}public\+Key\+Ring\char`\"{}\+:\mbox{[}\{\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}0370a77a257aa81f46629865eb8f3ca9cb052fcfd874e8648cfbea1fbf071b0280\char`\"{},\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+D5r16b\+F\+T\+Y3\+Ff\+Nht7kobq\+Qzk\+A\+Hs\+Uxzf\+King\+Y\+X\+X\+Y\+Uo\+Tf\+N\+D\+Sq\+C\+W2yjh\+Hdt9y\+W\+Rwtxx4z\+Wo\+J1m3p\+Eo6hz\+Q\+Tsw\+E\+A2\+Ue\+E\+B16j\+En\+Yi\+Ho\+D\+Fw\+G\+H9c9z\char`\"{}\}\mbox{]},\char`\"{}request\+Pub\+Key\char`\"{}\+:\char`\"{}0370a77a257aa81f46629865eb8f3ca9cb052fcfd874e8648cfbea1fbf071b0280\char`\"{},\char`\"{}x\+Pub\+Key\char`\"{}\+:\char`\"{}xpub6\+D5r16b\+F\+T\+Y3\+Ff\+Nht7kobq\+Qzk\+A\+Hs\+Uxzf\+King\+Y\+X\+X\+Y\+Uo\+Tf\+N\+D\+Sq\+C\+W2yjh\+Hdt9y\+W\+Rwtxx4z\+Wo\+J1m3p\+Eo6hz\+Q\+Tsw\+E\+A2\+Ue\+E\+B16j\+En\+Yi\+Ho\+D\+Fw\+G\+H9c9z\char`\"{}\} 
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a6e89d305e01f4580a9fe5baa025d058c}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a8c9a25c53df7337419ddf36c364dcb58}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a8c9a25c53df7337419ddf36c364dcb58}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ExportWalletWithKeystore@{ExportWalletWithKeystore}}
+\index{ExportWalletWithKeystore@{ExportWalletWithKeystore}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ExportWalletWithKeystore()}{ExportWalletWithKeystore()}}
+{\footnotesize\ttfamily virtual nlohmann\+::json Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Export\+Wallet\+With\+Keystore (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$}]{master\+Wallet,  }\item[{const std\+::string \&}]{backup\+Password,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Export key store content of the master wallet in json format. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface create or imported by wallet factory object. \\
+\hline
+{\em backup\+Password} & use to decrypt key store file. Backup password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em pay\+Password} & use to decrypt and generate mnemonic temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em with\+Priv\+Key} & indicate keystore contain private key or not. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return key store content in json format. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a5c18316a50b9a63e766dc9fcd1ff71e9}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7c90bd7aa9f395c6e40a5400d9b69b69}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7c90bd7aa9f395c6e40a5400d9b69b69}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ExportWalletWithMnemonic@{ExportWalletWithMnemonic}}
+\index{ExportWalletWithMnemonic@{ExportWalletWithMnemonic}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ExportWalletWithMnemonic()}{ExportWalletWithMnemonic()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Export\+Wallet\+With\+Mnemonic (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$}]{master\+Wallet,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Export mnemonic of the master wallet. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface created or imported by wallet factory object. \\
+\hline
+{\em pay\+Password} & use to decrypt and generate mnemonic temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return the mnemonic of master wallet. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a7f3b0d8170f237ee7747633bf2bf322d}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_acfcaa78b7e3e4ca0b862a27583faef5f}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_acfcaa78b7e3e4ca0b862a27583faef5f}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ExportxPrivateKey@{ExportxPrivateKey}}
+\index{ExportxPrivateKey@{ExportxPrivateKey}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ExportxPrivateKey()}{ExportxPrivateKey()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Exportx\+Private\+Key (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$}]{master\+Wallet,  }\item[{const std\+::string \&}]{pay\+Passwd }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Export root extend private key of wallet. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet} & A pointer of master wallet interface created or imported by wallet factory object. \\
+\hline
+{\em pay\+Passwd} & use to decrypt and generate mnemonic temporarily. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+extend private key. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_ad6bc0c797f037507d106bde18d822be8}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_af15726164b42985475351985b6e4a3cf}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_af15726164b42985475351985b6e4a3cf}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GenerateMnemonic@{GenerateMnemonic}}
+\index{GenerateMnemonic@{GenerateMnemonic}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GenerateMnemonic()}{GenerateMnemonic()}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Generate\+Mnemonic (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{language,  }\item[{int}]{word\+Count = {\ttfamily 12} }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Generate a mnemonic by random 128 entropy. We support English, Chinese, French, Italian, Japanese, and Spanish 6 types of mnemonic currently. 
+\begin{DoxyParams}{Parameters}
+{\em language} & specify mnemonic language. \\
+\hline
+{\em word\+Count} & value can only be one of \{12, 15, 18, 21, 24\}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+a random mnemonic. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_afdd32ffe8e5b849b887b996481684e4a}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a60ac7d88eaccea4f7f6200422dde7cd8}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a60ac7d88eaccea4f7f6200422dde7cd8}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GetAllMasterWalletIds@{GetAllMasterWalletIds}}
+\index{GetAllMasterWalletIds@{GetAllMasterWalletIds}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GetAllMasterWalletIds()}{GetAllMasterWalletIds()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$std\+::string$>$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Get\+All\+Master\+Wallet\+Ids (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get manager available master wallet ids. \begin{DoxyReturn}{Returns}
+available ids array. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a92f7a6b850043e7ad0670c5fc6182afe}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a75487405417ca4141342e7e658f0ad68}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a75487405417ca4141342e7e658f0ad68}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GetAllMasterWallets@{GetAllMasterWallets}}
+\index{GetAllMasterWallets@{GetAllMasterWallets}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GetAllMasterWallets()}{GetAllMasterWallets()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$\mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}} $\ast$$>$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Get\+All\+Master\+Wallets (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get manager existing master wallets. \begin{DoxyReturn}{Returns}
+existing master wallet array. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a7cfa13ccd55bffb07663bad34bdf8544}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a69d62ae01a6a03d94abbc58d51709995}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a69d62ae01a6a03d94abbc58d51709995}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GetMasterWallet@{GetMasterWallet}}
+\index{GetMasterWallet@{GetMasterWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GetMasterWallet()}{GetMasterWallet()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Get\+Master\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get a master wallet object by id. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+Id} & master wallet id. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+master wallet object. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_af5f582e35b1ade0b537e202bbdfa04f0}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab0d650d4b7653bf2b2c6e9c93dfd97ed}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ab0d650d4b7653bf2b2c6e9c93dfd97ed}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GetMultiSignPubKey@{GetMultiSignPubKey}}
+\index{GetMultiSignPubKey@{GetMultiSignPubKey}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GetMultiSignPubKey()}{GetMultiSignPubKey()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Get\+Multi\+Sign\+Pub\+Key (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{phrase,  }\item[{const std\+::string \&}]{phrase\+Password }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get public key for creating multi sign wallet with phrase. 
+\begin{DoxyParams}{Parameters}
+{\em phrase} & is something like mnemonic generated from \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_af15726164b42985475351985b6e4a3cf}{Generate\+Mnemonic()}}. \\
+\hline
+{\em phrase\+Password} & combine with random seed to generate root key and chain code. Phrase password can be empty or between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+public key as expected. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_ad913604916598af802d69caaf5890a9b}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_aac65dda92cdc02dfe236af67d02368a0}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_aac65dda92cdc02dfe236af67d02368a0}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!GetMultiSignPubKey@{GetMultiSignPubKey}}
+\index{GetMultiSignPubKey@{GetMultiSignPubKey}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{GetMultiSignPubKey()}{GetMultiSignPubKey()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily virtual std\+::string Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Get\+Multi\+Sign\+Pub\+Key (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{priv\+Key }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Get public key for creating multi sign wallet with private key. 
+\begin{DoxyParams}{Parameters}
+{\em priv\+Key} & private key to do the sign job of related multi-\/sign accounts. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+public key as expected. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a3b787014d898f423de46c4b05c1b0967}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a552e9f3aab22eef22bad847164277c36}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a552e9f3aab22eef22bad847164277c36}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ImportReadonlyWallet@{ImportReadonlyWallet}}
+\index{ImportReadonlyWallet@{ImportReadonlyWallet}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ImportReadonlyWallet()}{ImportReadonlyWallet()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Import\+Readonly\+Wallet (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+ID,  }\item[{const nlohmann\+::json \&}]{wallet\+Json }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Import read-\/only(watch) wallet which does not contain any private keys. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+ID} & is the unique identification of a master wallet object. \\
+\hline
+{\em wallet\+Json} & generate by \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a7e6e810a3dad41a025b7236f8fd301e6}{Export\+Readonly\+Wallet()}}. \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_a4386093e3e0d8dcbc3d7e5b3bc4b1685}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ae53d9bade191ea6536c3b9583d2c7925}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_ae53d9bade191ea6536c3b9583d2c7925}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ImportWalletWithKeystore@{ImportWalletWithKeystore}}
+\index{ImportWalletWithKeystore@{ImportWalletWithKeystore}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ImportWalletWithKeystore()}{ImportWalletWithKeystore()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Import\+Wallet\+With\+Keystore (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+Id,  }\item[{const nlohmann\+::json \&}]{keystore\+Content,  }\item[{const std\+::string \&}]{backup\+Password,  }\item[{const std\+::string \&}]{pay\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Import master wallet by key store file. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+Id} & is the unique identification of a master wallet object. \\
+\hline
+{\em keystore\+Content} & specify key store content in json format. \\
+\hline
+{\em backup\+Password} & use to encrypt key store file. Backup password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em pay\+Password} & use to encrypt important things(such as private key) in memory. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em phrase\+Password} & combine with random seed to generate root key and chain code. Phrase password can be empty or between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_ae1eda50b1e6c770b569745ea54b8dbfb}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+\mbox{\Hypertarget{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a78bbe2c9b355e3566ed6dc0e8f78f4fa}\label{class_elastos_1_1_ela_wallet_1_1_i_master_wallet_manager_a78bbe2c9b355e3566ed6dc0e8f78f4fa}} 
+\index{Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}!ImportWalletWithMnemonic@{ImportWalletWithMnemonic}}
+\index{ImportWalletWithMnemonic@{ImportWalletWithMnemonic}!Elastos::ElaWallet::IMasterWalletManager@{Elastos::ElaWallet::IMasterWalletManager}}
+\doxysubsubsection{\texorpdfstring{ImportWalletWithMnemonic()}{ImportWalletWithMnemonic()}}
+{\footnotesize\ttfamily virtual \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_i_master_wallet}{I\+Master\+Wallet}}$\ast$ Elastos\+::\+Ela\+Wallet\+::\+I\+Master\+Wallet\+Manager\+::\+Import\+Wallet\+With\+Mnemonic (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{master\+Wallet\+ID,  }\item[{const std\+::string \&}]{mnemonic,  }\item[{const std\+::string \&}]{phrase\+Password,  }\item[{const std\+::string \&}]{pay\+Password,  }\item[{bool}]{single\+Address,  }\item[{time\+\_\+t}]{timestamp = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+Import master wallet by mnemonic. 
+\begin{DoxyParams}{Parameters}
+{\em master\+Wallet\+ID} & is the unique identification of a master wallet object. \\
+\hline
+{\em mnemonic} & for importing the master wallet. \\
+\hline
+{\em phrase\+Password} & combine with mnemonic to generate root key and chain code. Phrase password can be empty or between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em pay\+Password} & use to encrypt important things(such as private key) in memory. Pay password should between 8 and 128, otherwise will throw invalid argument exception. \\
+\hline
+{\em single\+Address} & single\+Address if true created wallet will have only one address inside, otherwise sub wallet will manager a chain of addresses for security. \\
+\hline
+{\em timestamp} & the value of time in seconds since 1970-\/01-\/01 00\+:00\+:00. It means the time when the wallet contains the first transaction. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+If success will return a pointer of master wallet interface. 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{class_elastos_1_1_ela_wallet_1_1_master_wallet_manager_aa15c1a42f1ff44f57e4dca60dde0a536}{Elastos\+::\+Ela\+Wallet\+::\+Master\+Wallet\+Manager}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Interface/I\+Master\+Wallet\+Manager.\+h\end{DoxyCompactItemize}
