@@ -1,6 +1,10 @@
-This is an instruction for demonstrating creating a wallet and communicating with node.
+This is an instruction for creating a wallet and communicating with node.
 
 - [Initialize](#Initialize)
+- [Create Master-Wallet](#Create a master wallet)
+- [Create Sub-wallet](#Create a sub wallet)
+- [Register callback for sub walle](#Register callback for sub walle)
+- [Demo of details](#Demo of details)
 
 ## Initialize
 
@@ -96,7 +100,7 @@ try {
 }
 ```
 
-## Create sub wallet
+## Create a sub wallet
 
 * Get all supported sub wallet ID
 
@@ -120,7 +124,7 @@ try {
 }
 ```
 
-* Register callback for sub wallet
+## Register callback for sub wallet
 
 ```c++
 class SubWalletCallback: public ISubWalletCallback {
