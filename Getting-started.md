@@ -1,5 +1,7 @@
 This is an instruction for demonstrating creating a wallet and communicating with node.
 
+- [Initialize](#Initialize)
+
 ## Initialize
 
 Copy all files(Config.cfg, mnemonic_chinese.txt mnemonic_*.txt) from `Data` directory of source code to the `rootPath`, and then create an instance of **MasterWalletManager**
