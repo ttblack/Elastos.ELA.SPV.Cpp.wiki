@@ -1,10 +1,10 @@
 This is an instruction for creating a wallet and communicating with node.
 
 - [Initialize](#Initialize)
-- [Create Master Wallet](#Create a master wallet)
-- [Create Sub-wallet](#Create a sub wallet)
-- [Register callback for sub walle](#Register callback for sub walle)
-- [Demo of details](#Demo of details)
+- [Create Master-Wallet](#Create-a-master-wallet)
+- [Create Sub-wallet](#Create-a-sub-wallet)
+- [Register callback for sub walle](#Register-callback-for-sub-wallet)
+- [Demo of details](#Demo-of-details)
 
 ## Initialize
 
