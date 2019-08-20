@@ -13,4 +13,4 @@ Run doxygen.sh on project directory, will generate the detail document of interf
 ## Do we have the demo?
 
 Yes, we have. in the Sample directory of the project. 
-the path is : <https://github.com/elastos/Elastos.ELA.SPV.Cpp/blob/master/Sample/Sample.cpp>
+the link is : <https://github.com/elastos/Elastos.ELA.SPV.Cpp/blob/master/Sample/Sample.cpp>
