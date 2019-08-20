@@ -7,8 +7,6 @@ This is an instruction for creating a wallet and communicating with node.
 - [Remove callback from sub wallet](#Remove-callback-from-sub-wallet)
 - [Create a normal transfer](#Create-a-normal-transfer)
 - [Create a cross-chain transaction](#Create-a-cross-chain-transaction)
-  - [Deposit](#Create-a-deposit-transaction)
-  - [Withdraw](#Create-a-withdraw-transaction)
 - [Create Producer transaction](#Create-Producer-transaction)
   - [Register producer](#Create-a-register-producer-transaction)
   - [Update producer](#Create-a-update-producer-transaction)
@@ -222,9 +220,6 @@ try {
 ```
 
 ## Create a cross-chain transaction
-
-#### Create a deposit transaction
-
 * Deposit 1 ELA to ID chain
 
 ```c++
@@ -257,7 +252,6 @@ try {
     // exception process
 }
 ```
-#### Create a withdraw transaction
 
 * Withdraw 1 ELA from ID chain
 
