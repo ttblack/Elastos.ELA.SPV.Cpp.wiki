@@ -7,8 +7,14 @@ This is an instruction for creating a wallet and communicating with node.
 - [Remove callback from sub wallet](#Remove-callback-from-sub-wallet)
 - [Create a normal transfer](#Create-a-normal-transfer)
 - [Create a cross-chain transaction](#Create-a-cross-chain-transaction)
-  - [Create a deposit transaction](#Create-a-deposit-transaction)
-  - [Create a withdraw transaction](#Create-a-withdraw-transaction)
+  - [Deposit](#Create-a-deposit-transaction)
+  - [Withdraw](#Create-a-withdraw-transaction)
+- [Create Producer transaction](#Create-Producer-transaction)
+  - [Register producer](#Create-a-register-producer-transaction)
+  - [Update producer](#Create-a-update-producer-transaction)
+  - [Cancel producer](#Create-a-cancel-producer-transaction)
+  - [Vote to a producer](#Create-a-vote-transaction-to-a-producer)
+  - [Retrieve deposit](#Create-a-retrieve-transaction)
 - [Sign and publish transaction](#Sign-and-publish-transaction)
 - [Deinitialize](#Deinitialize)
 - [Demo](#Demo)
@@ -59,8 +65,9 @@ const std::string walletID = "HDWalletID";
 const std::string phrasePassword = "";
 const std::string payPassword = "Pay_Password~123^456";
 const bool singleAddress = false;
+const std::string wordCount = 12;
 try {
-    const std::string mnemonic = manager->GenerateMnemonic("english");
+    const std::string mnemonic = manager->GenerateMnemonic("english", wordCount);
     IMasterWallet *masterWallet = manager->CreateMasterWallet(
         walletID, mnemonic, phrasePassword, payPassword, singleAddress);
 } catch (...) {
@@ -72,17 +79,20 @@ try {
 
 ```c++
 // ...
-const nlohmann::json coSigners = nlohmann::json::parse(
-		"[\"xpub6DSDG7HScbZ3v28yA5KR4oe9k9Lf88wPhnqrPmm1a1F5d3Vzb2Q3bBnbjzjjN13FSfmq6aw7UJaE2kV7nD29BEtcscPEcW2cg9GJQGUkv8B\","
-		" \"xpub6DCX6mg4DPyx3HVVW1PfvAiFkgsD2DnjKM7Fh9JWBSEzcZYyQb6WqjFeB2QufWtinigaSwki3BaosWxiL6n4gLNQLY99BxPinN9GLskSZ3x\","
-		" \"xpub6CmwewNCWuW4pgGLmuYK8DJ5vVB8b7sEdHckKR1JoYZCKe9F1wQHCUxF6pK6TQpPChNy8P8Pzr6DZ6PE8KW1HjH9rNJhDFaGrt4j8EXTW12\","
-		" \"xpub6D21tfS6asgKsGBizVCsQrNahi4CgvGm45wMRtqFp3ivEvAnmiDC5KB4q7NPiX47t1pypvJxSmXsSNzBNwWiJTTPReZ6294KU4P867zpY83\"]");
+const std::string mnemonic =
+		"abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about";
 uint32_t requiredSignCount = 3;
+time_t timestamp = 0;
+nlohmann::json coSigners = nlohmann::json::parse(
+		"[\"03FC8B9408A7C5AE6F8109BA97CE5429C1CD1F09C0655E4EC05FC0649754E4FB6C\","
+		" \"02848A8F1880408C4186ED31768331BC9296E1B0C3EC7AE6F11E9069B16013A9C5\","
+		" \"02775B47CCB0808BA70EA16800385DBA2737FDA090BB0EBAE948DD16FF658CA74D\","
+		" \"03E5B45B44BB1E2406C55B7DD84B727FAD608BA7B7C11A9C5FFBFEE60E427BD1DA\"]");
 
 try {
 	// ...
     IMasterWallet *masterWallet = manager->CreateMultiSignMasterWallet(
-        walletID, mnemonic, phrasePassword, payPassword, coSigners, requiredSignCount);
+        walletID, mnemonic, phrasePassword, payPassword, coSigners, requiredSignCount, timestamp);
 } catch (...) {
     // exception process
 }
@@ -93,16 +103,17 @@ try {
 ```c++
 // ...
 nlohmann::json coSigners = nlohmann::json::parse(
-		"[\"xpub6DSDG7HScbZ3v28yA5KR4oe9k9Lf88wPhnqrPmm1a1F5d3Vzb2Q3bBnbjzjjN13FSfmq6aw7UJaE2kV7nD29BEtcscPEcW2cg9GJQGUkv8B\","
-		" \"xpub6DCX6mg4DPyx3HVVW1PfvAiFkgsD2DnjKM7Fh9JWBSEzcZYyQb6WqjFeB2QufWtinigaSwki3BaosWxiL6n4gLNQLY99BxPinN9GLskSZ3x\","
-		" \"xpub6CmwewNCWuW4pgGLmuYK8DJ5vVB8b7sEdHckKR1JoYZCKe9F1wQHCUxF6pK6TQpPChNy8P8Pzr6DZ6PE8KW1HjH9rNJhDFaGrt4j8EXTW12\","
-		" \"xpub6D21tfS6asgKsGBizVCsQrNahi4CgvGm45wMRtqFp3ivEvAnmiDC5KB4q7NPiX47t1pypvJxSmXsSNzBNwWiJTTPReZ6294KU4P867zpY83\"]");
+		"[\"03FC8B9408A7C5AE6F8109BA97CE5429C1CD1F09C0655E4EC05FC0649754E4FB6C\","
+		" \"02848A8F1880408C4186ED31768331BC9296E1B0C3EC7AE6F11E9069B16013A9C5\","
+		" \"02775B47CCB0808BA70EA16800385DBA2737FDA090BB0EBAE948DD16FF658CA74D\","
+		" \"03E5B45B44BB1E2406C55B7DD84B727FAD608BA7B7C11A9C5FFBFEE60E427BD1DA\"]");
 uint32_t requiredSignCount = 3;
+time_t timestamp = 0;
 
 try {
     // ...
     IMasterWallet *masterWallet = manager->CreateMultiSignMasterWallet(
-        walletID, coSigners, requiredSignCount);
+        walletID, coSigners, requiredSignCount, timestamp);
 } catch (...) {
     // exception process
 }
@@ -267,6 +278,96 @@ try {
     // exception process
 }
 ```
+## Create Producer transaction
+
+#### Create a register producer transaction
+```c++
+// ...
+IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+if (mainchainSubWallet == nullptr) {
+	//subWallet is not instance of IMainchainSubWallet
+	return;
+}
+std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
+std::string nodePubKey = "0296e28b9bced49e175de2d2ae0e6a03724da9d00241213c988eeb65583a14f0c9";
+std::string nickName = "xxx";
+std::string url = "xxx.com";
+std::string ipAddress = "127.0.0.1:8080";
+uint64_t location = 86;
+std::string memo = "memo";
+
+nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
+																	location, payPasswd);
+
+nlohmann::json tx = mainchainSubWallet->CreateRegisterProducerTransaction("", payload, std::to_string(500000000000 + 10000),memo);
+	
+```
+
+#### Create a update producer transaction
+```c++
+// ...
+IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet)
+if (mainchainSubWallet == nullptr) {
+	//subWallet is not instance of IMainchainSubWallet
+	return;
+}
+
+std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
+std::string nodePubKey = mainchainSubWallet->GetPublicKey();
+std::string nickName = "xxx";
+std::string url = "xxx.com";
+std::string ipAddress = "110.110.110.110";
+uint64_t location = 86;
+std::string memo = "memo";
+
+nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
+																		 location, payPasswd);
+
+nlohmann::json tx = mainchainSubWallet->CreateUpdateProducerTransaction("", payload, memo);
+
+```
+#### Create a cancel producer transaction
+```c++
+// ...
+IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+if (mainchainSubWallet == nullptr) {
+	//subWallet is not instance of IMainchainSubWallet
+	return;
+}
+
+std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
+nlohmann::json payload = mainchainSubWallet->GenerateCancelProducerPayload(pubKey, payPasswd);
+std::string memo = "memo";
+nlohmann::json tx = mainchainSubWallet->CreateCancelProducerTransaction("", payload, memo);
+```
+
+#### Create a vote transaction to a producer
+```c++
+// ...
+IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+if (mainchainSubWallet == nullptr) {
+	//subWallet is not instance of IMainchainSubWallet
+	return;
+}
+nlohmann::json producers = nlohmann::json::parse("[\"0205a250b3a96ccc776604fafb84b0f8623fdfda6ec8f42c9154aa727bd95edfe2\",\"03d55285f06683c9e5c6b5892a688affd046940c7161571611ea3a98330f72459f\",\"032459feb52daadef9d6336386bd962c4ca28077c54bda35c83b9430fc9ce7e049\",\"02b6d98b9e8f484e4ea83d5278099be59f945951bb6dc464b792ba0895eab1a774\",\"02f545384070dbee5e259502bd2c22382082c64505ff9df6bb36e3ba44f0607b7e\"]");
+std::string stake = "5000000000";
+std::string memo = "memo";
+nlohmann::json tx = mainchainSubWallet->CreateVoteProducerTransaction("", stake, producers, memo, true);
+```
+#### Create a retrieve transaction
+```c++
+// ...
+IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+if (mainchainSubWallet == nullptr) {
+	//subWallet is not instance of IMainchainSubWallet
+	return;
+}
+std::string memo = "memo";
+std::string stake = "5000000000";
+nlohmann::json tx = mainchainSubWallet->CreateRetrieveDepositTransaction(stake, memo);
+
+```
+
 After creating a transaction, then need to sign and publishing transaction
 
 ## Sign and publish transaction
