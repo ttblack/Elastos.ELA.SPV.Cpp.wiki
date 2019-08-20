@@ -200,9 +200,8 @@ try {
 ```
 If you create a sub wallet, you can Sync the data from the connected node. we can send and receive ela with this wallet.
 
-
+Now we can create the transaction and published it now.
 ## Create a normal transfer
-
 * Create a normal transfer asset transaction implemented in SubWallet
 
 ```c++
