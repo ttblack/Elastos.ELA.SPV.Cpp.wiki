@@ -8,7 +8,7 @@ We have tested on Linux(Unbuntu) MacOS and Android(>=6.0), IOS. Windows will be 
 
 ## Do we have the detailed Interface Document?
 
-Run doxygen.sh on project directory, will generate the detail document of interface.
+Run doxygen.sh on project directory, will generate the detail document of the interface.
 
 ## Do we have the demo?
 
