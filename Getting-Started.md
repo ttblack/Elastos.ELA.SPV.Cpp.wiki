@@ -276,11 +276,6 @@ try {
 #### Create a register producer transaction
 ```c++
 // ...
-IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
-if (mainchainSubWallet == nullptr) {
-	//subWallet is not instance of IMainchainSubWallet
-	return;
-}
 std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
 std::string nodePubKey = "0296e28b9bced49e175de2d2ae0e6a03724da9d00241213c988eeb65583a14f0c9";
 std::string nickName = "xxx";
@@ -289,22 +284,25 @@ std::string ipAddress = "127.0.0.1:8080";
 uint64_t location = 86;
 std::string memo = "memo";
 
-nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
-																	location, payPasswd);
-
-nlohmann::json tx = mainchainSubWallet->CreateRegisterProducerTransaction("", payload, std::to_string(500000000000 + 10000),memo);
+try {
+	IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+	if (mainchainSubWallet == nullptr) {
+		//subWallet is not instance of IMainchainSubWallet
+		return;
+	}
+	nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
+							location, payPasswd);
+	
+	nlohmann::json tx = mainchainSubWallet->CreateRegisterProducerTransaction("", payload, std::to_string(500000000000 + 10000),memo);
+} catch (...) {
+	// exception process
+}
 	
 ```
 
 #### Create a update producer transaction
 ```c++
 // ...
-IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet)
-if (mainchainSubWallet == nullptr) {
-	//subWallet is not instance of IMainchainSubWallet
-	return;
-}
-
 std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
 std::string nodePubKey = mainchainSubWallet->GetPublicKey();
 std::string nickName = "xxx";
@@ -312,52 +310,75 @@ std::string url = "xxx.com";
 std::string ipAddress = "110.110.110.110";
 uint64_t location = 86;
 std::string memo = "memo";
-
-nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
-																		 location, payPasswd);
-
-nlohmann::json tx = mainchainSubWallet->CreateUpdateProducerTransaction("", payload, memo);
+try {
+	IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet)
+	if (mainchainSubWallet == nullptr) {
+		//subWallet is not instance of IMainchainSubWallet
+		return;
+	}
+	nlohmann::json payload = mainchainSubWallet->GenerateProducerPayload(pubKey, nodePubKey, nickName, url, ipAddress,
+							location, payPasswd);
+	
+	nlohmann::json tx = mainchainSubWallet->CreateUpdateProducerTransaction("", payload, memo);
+} catch (...) {
+	// exception process
+}
 
 ```
 #### Create a cancel producer transaction
 ```c++
 // ...
-IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
-if (mainchainSubWallet == nullptr) {
-	//subWallet is not instance of IMainchainSubWallet
-	return;
+try {
+	IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+	if (mainchainSubWallet == nullptr) {
+		//subWallet is not instance of IMainchainSubWallet
+		return;
+	}
+	std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
+	nlohmann::json payload = mainchainSubWallet->GenerateCancelProducerPayload(pubKey, payPasswd);
+	std::string memo = "memo";
+	nlohmann::json tx = mainchainSubWallet->CreateCancelProducerTransaction("", payload, memo);
+} catch (...) {
+	// exception process
 }
 
-std::string pubKey = mainchainSubWallet->GetOwnerPublicKey();
-nlohmann::json payload = mainchainSubWallet->GenerateCancelProducerPayload(pubKey, payPasswd);
-std::string memo = "memo";
-nlohmann::json tx = mainchainSubWallet->CreateCancelProducerTransaction("", payload, memo);
 ```
 
 #### Create a vote transaction to a producer
 ```c++
 // ...
-IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
-if (mainchainSubWallet == nullptr) {
-	//subWallet is not instance of IMainchainSubWallet
-	return;
-}
 nlohmann::json producers = nlohmann::json::parse("[\"0205a250b3a96ccc776604fafb84b0f8623fdfda6ec8f42c9154aa727bd95edfe2\",\"03d55285f06683c9e5c6b5892a688affd046940c7161571611ea3a98330f72459f\",\"032459feb52daadef9d6336386bd962c4ca28077c54bda35c83b9430fc9ce7e049\",\"02b6d98b9e8f484e4ea83d5278099be59f945951bb6dc464b792ba0895eab1a774\",\"02f545384070dbee5e259502bd2c22382082c64505ff9df6bb36e3ba44f0607b7e\"]");
 std::string stake = "5000000000";
 std::string memo = "memo";
-nlohmann::json tx = mainchainSubWallet->CreateVoteProducerTransaction("", stake, producers, memo, true);
+
+try {
+	IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+	if (mainchainSubWallet == nullptr) {
+		//subWallet is not instance of IMainchainSubWallet
+		return;
+	}
+	
+	nlohmann::json tx = mainchainSubWallet->CreateVoteProducerTransaction("", stake, producers, memo, true);
+} catch (...) {
+	// exception process
+}
+
 ```
 #### Create a retrieve transaction
 ```c++
 // ...
-IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
-if (mainchainSubWallet == nullptr) {
-	//subWallet is not instance of IMainchainSubWallet
-	return;
-}
 std::string memo = "memo";
 std::string stake = "5000000000";
-nlohmann::json tx = mainchainSubWallet->CreateRetrieveDepositTransaction(stake, memo);
+try {
+	IMainchainSubWallet *mainchainSubWallet = dynamic_cast<IMainchainSubWallet *>(subWallet);
+	if (mainchainSubWallet == nullptr) {
+		//subWallet is not instance of IMainchainSubWallet
+		return;
+	}
+	nlohmann::json tx = mainchainSubWallet->CreateRetrieveDepositTransaction(stake, memo);
+} catch (...) {
+	// exception proces
+}
 
 ```
 
