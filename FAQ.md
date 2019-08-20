@@ -1,5 +1,5 @@
 - [What platform do we support?](#What-platform-do-we-support)
-- [Do we have the detailed Interface Document?](#Do-we-have-the-detailed-Interface-Document?) 
+- [Do we have the detailed Interface Document?](#Do-we-have-the-detailed-Interface-Document) 
 - [Do we have the demo?](#Do-we-have-the-demo)                                                     
 
 ## What platform do we support?
