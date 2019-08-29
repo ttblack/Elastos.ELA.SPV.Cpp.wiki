@@ -428,6 +428,7 @@ try {
 Delete instance **MasterWalletManager** before program exit
 
 ```c++
+manager->FlushData();
 delete manager;
 ```
 
